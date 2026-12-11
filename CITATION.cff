@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the Letter and this repository."
+message: "If you use this code or data, please cite the Letter."
 title: "Code and data for 'A nonthermal frequency scale for gravitational-wave reflection by Kerr black holes'"
 type: software
 authors:
@@ -9,3 +9,15 @@ authors:
 repository-code: "https://github.com/jahedabedi/kerr-greybody-reflection"
 license: MIT
 date-released: "2026-12-10"
+preferred-citation:
+  type: article
+  title: "A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes"
+  authors:
+    - family-names: Abedi
+      given-names: Jahed
+  year: 2026
+  month: 12
+  identifiers:
+    - type: other
+      value: "arXiv:2612.16762"
+  url: "https://arxiv.org/abs/2612.16762"
