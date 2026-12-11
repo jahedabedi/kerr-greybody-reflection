@@ -2,9 +2,23 @@
 
 Manuscript source, code and data for the Letter
 
-> J. Abedi, *A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes* (2026).
+> Jahed Abedi, *A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes*, [arXiv:2612.16762](https://arxiv.org/abs/2612.16762) [gr-qc] (2026).
 
-The arXiv number will be added here once it is assigned.
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@article{Abedi:2026alj,
+    author = "Abedi, Jahed",
+    title = "{A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes}",
+    eprint = "2612.16762",
+    archivePrefix = "arXiv",
+    primaryClass = "gr-qc",
+    month = "12",
+    year = "2026"
+}
+```
 
 ## Contents
 
