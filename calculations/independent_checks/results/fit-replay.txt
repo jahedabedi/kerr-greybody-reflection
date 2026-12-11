@@ -1,0 +1,32 @@
+j  Bwide  pwide  Bhigh  phigh  2D  BH  dBrel  absHold70  BcorrRel  pcorr
+0.700 13.04377363 5.69648753 13.04921371 5.37171625 13.05234024 15.08140456 0.00023953824 0.018544847 6.3696473e-05 5.08001227
+0.900 13.28897213 5.44541254 13.29214217 5.25616207 13.29423090 20.69780099 0.00015711585 0.010806439 2.2838513e-05 5.02928119
+0.990 13.40694710 5.38716554 13.40963926 5.22644386 13.41147141 50.82350503 0.00013661027 0.0091774095 1.5607077e-05 5.02018852
+0.998 13.41821336 5.34872199 13.42029965 5.22417075 13.42211236 105.67877819 0.00013505403 0.0071120318 1.511596e-05 5.01956876
+fixed B 13.4221123617  power 5.1159523673  held-out log residual -0.0061794053  decades -0.0026836816
+fixed B 105.6787781922  power -5502.5853828206  held-out log residual -314.5028268925  decades -136.5868422624
+ratio fitted 7.8745468386  predicted 7.8734833493  dT percent 6.3942014454
+x=85  model -1160.5881993354  raw residual 0.0742567698  corrected 0.0015623614  obs/model 1.0770833325
+measured decades 430.00450238  Hawking decades 3350.38684629
+archived max change 1.81854e-114
+archived max flux_difference 3.33338e-101
+archived max angular_difference 4.07391e-31
+archived max real_minus_1 1.2224973033880815e-8
+archived max real_minus_2 1.711775212243083e-6
+scaled endpoints 0.30 2.6779419e-06
+scaled endpoints 0.50 1.4158839e-06
+scaled endpoints 0.70 9.7534053e-07
+scaled endpoints 0.90 7.4023159e-07
+scaled endpoints 0.99 6.6627579e-07
+three modes  first-order 1.841002957 L3 1.846411994 L4 1.849313085 triplet 1.002905304
+max plotted ordinate overlap archive-window 2.545212744e-6
+max plotted ordinate overlap new-window-2 0.0001592294941584
+Independent radial grid (from fluxes.csv adjacent to this script)
+unscaled benchmarks compared 23 max log discrepancy 6.039018864018499e-11
+new j=.998  x=85  c*residual 3.14960089  corrected residual 0.00156236142
+new j=.998  x=160  c*residual 3.11758608  corrected residual 0.00042901733
+new j=.998  x=320  c*residual 3.09980684  corrected residual 0.000103165758
+new j=.998  x=700  c*residual 3.09047952  corrected residual 2.04585821e-05
+new j=.998  x=1000  c*residual 3.08822559  corrected residual 9.80412718e-06
+free high-frequency check B 13.4220953707 p 5.02174558
+max of ten reconstructed scaled-window discrepancies 2.1221027418315802e-7

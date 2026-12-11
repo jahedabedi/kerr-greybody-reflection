@@ -1,0 +1,4 @@
+All 7 insert blocks tested inside a temporary copy of the November 27 REVTeX Letter.
+Three pdflatex draft-mode passes and one BibTeX pass completed.
+Unresolved citations, undefined references, multiply defined labels: 0.
+Manuscript layout and length were not assessed by this syntax check.

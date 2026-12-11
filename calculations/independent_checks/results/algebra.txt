@@ -1,0 +1,30 @@
+SymPy 1.13.2
+PASS normal form has no derivative
+PASS coefficient of squared frequency
+PASS transport primitive
+PASS critical derivative
+PASS quadratic optical coefficient
+PASS regularized q
+PASS regularized G
+PASS residue delta*q
+PASS simple pole of G in delta
+PASS regularized frequency-independent raw potential
+PASS regularized optical derivative
+PASS double pole of Q0
+PASS infinity transport
+PASS infinity potential remainder
+PASS horizon square
+PASS horizon momentum
+PASS lower imaginary ray
+PASS horizontal ray
+PASS circle Xr
+PASS circle optical depth derivative
+PASS outer residual, sign -1
+PASS outer residual, sign 1
+PASS Whittaker operator f
+PASS Whittaker operator g
+PASS local Wronskian
+PASS clockwise connection
+PASS Starobinsky coefficient with arbitrary bounded next angular term
+PASS higher Starobinsky powers cancel
+PASS absolute flux coefficient

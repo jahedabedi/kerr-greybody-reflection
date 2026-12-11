@@ -1,0 +1,61 @@
+CurrentDraft.lean:149:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CurrentDraft.lean:151:48: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CurrentDraft.lean:155:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CurrentDraft.lean:155:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CurrentDraft.lean:165:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CurrentDraft.lean:170:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CurrentDraft.lean:178:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CurrentDraft.lean:264:22: warning: This simp argument is unused:
+  pow_succ
+
+Hint: Omit it from the simp argument list.
+  simp [Complex.I_sq,̵ ̵p̵o̵w̵_̵s̵u̵c̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CurrentDraft.lean:264:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'CurrentDraft.scale_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.static_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.phase_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.corot_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.corot_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.adjacent_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.prefactor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.adjacent_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.log_double_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.double_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.whittaker_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.monodromy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.throat_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.dominant_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.inner_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.stationary_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.angular_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.extremal_scale_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.nh_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.scaled_log_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.upper_band_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.antipodal_flux_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.critical_flux_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.separated_throat_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.two_phase_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.inner_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.depth_anti_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.depth_gt_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentDraft.weber22_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

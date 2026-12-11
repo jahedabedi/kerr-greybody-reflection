@@ -1,0 +1,12 @@
+exact: simple-pole residue of the frequency-linear potential in X
+exact: double-pole coefficient in X
+exact: quadratic leading optical coordinate
+exact: general index K
+exact: general fixed-disk compatibility at the tip
+exact: finite Weber contribution
+exact: vanishing simple-pole residue at I*a
+exact: vanishing simple-pole residue at -I*a
+exact: exact rational primitive J'=dJ/dr
+exact: finite outer contribution
+local (2,2) = 19/12 outer = 3/2
+general c_rad = 3*m**2/8 + m*q/4 + m - 5*q**2/8 + q + 41/24

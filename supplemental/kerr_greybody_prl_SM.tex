@@ -1,0 +1,484 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.94in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,booktabs}
+\usepackage[colorlinks=true,urlcolor=blue!55!black,linkcolor=blue!55!black]{hyperref}
+\usepackage{xcolor}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\R}{\mathcal R}
+\newcommand{\Wr}{\operatorname{Wr}}
+\newcommand{\erfc}{\operatorname{erfc}}
+\newcommand{\Ree}{\operatorname{Re}}
+\newcommand{\Imm}{\operatorname{Im}}
+\newcommand{\Fb}{F_{\rm b}}
+\title{Supplemental Material for ``A Nonthermal Frequency Scale for\\ Gravitational-Wave Reflection by Kerr Black Holes''\\[4pt]
+\large Proof of the physical matching estimate at fixed subextremal spin}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\noindent
+We prove the relative propagation estimate for the three physical
+boundary solutions at fixed spin. The angular input is the published
+large-positive-frequency expansion on the regular $(2,2)$ branch.
+The proof below uses complex ordinary differential equations. Lean
+checks component inequalities and Wronskian stability, and symbolic and
+numerical calculations provide separate checks.\par\medskip\noindent
+
+\textbf{Theorem (fixed-spin gravitational reflectivity).} Let $\nu=M\omega\to+\infty$ be real, fix $0<j=a/M<1$, and take $(s,\ell,m)=(-2,2,2)$. Use unit incident and outgoing Teukolsky waves at infinity and the ingoing Frobenius solution at the future horizon. With the standard flux conversion for spin weight $s=-2$, the argument below gives
+\begin{equation}
+ \R_{22}=
+ \frac{9\pi}{4096j^{10}}\exp\!\left(\frac{4j\arccos j}{\sqrt{1-j^2}}\right)
+ \nu^{-5} e^{-4D(j)\nu}\,[1+O_j(\nu^{-1/3})],
+ \qquad D(j)=\frac{3\pi}{2}+j+\frac{\arccos j}{\sqrt{1-j^2}} .
+ \label{eq:result}
+\end{equation}
+The symbol $O_j$ allows the bound and its frequency threshold to depend on the fixed spin. The power $1/3$ bounds the error of this matching construction. The formal first correction has order $1/\nu$ and requires a sharper estimate. This note identifies the physical sectors by explicit paths in the ordinary radial plane.
+
+\section{Boundary conditions, optical phase and local coefficients}
+Set $M=1$ through the proof and denote the frequency by $\nu$. Put $\sigma=\sqrt{1-a^2}$, $r_\pm=1\pm\sigma$, $A_\pm=r_\pm/\sigma$, $S=r^2+a^2$, $\Delta=(r-r_+)(r-r_-)$, $K=\nu S-am$ and $b=-\ii a$. Set
+\[
+ X=r+A_+\log(r-r_+)-A_-\log(r-r_-),\qquad X'=S/\Delta,\qquad
+ X_b=X(b),\quad \delta=X-X_b .
+\]
+Logarithms start on the exterior and pass below both horizons if continued to their left. In particular $\Imm X_b=-D(a)$. A real additive constant in $X$ only changes the complex amplitude convention. The radial equation is
+\[
+ \Delta R''+(s+1)\Delta'R'
+ +\left[\frac{K^2-2\ii s(r-1)K}{\Delta}+4\ii s\nu r-\lambda\right]R=0.
+\]
+We use the published positive-real oblate expansion on the regular angular branch, in the convention $\lambda=A_{s\ell m}+c^2-2mc$, $c=a\nu$. For the mode in question $\lambda=-6c+3+3/(4c)+O(c^{-2})$. Its first two orders suffice for the radial estimates. The additional angular coefficient gives $|\mathcal C|^2=144\nu^2+O_j(\nu)$ in the exact radial Starobinsky polynomial. See \href{https://arxiv.org/pdf/1810.00432}{Casals, Ottewill and Warburton, Sec.~III} and \href{https://arxiv.org/pdf/2102.06734}{Casals and Teixeira da Costa, Prop.~2.3 (angular expansion with remainder) and Sec.~3 (radial constants)}.
+
+For $\psi=\Delta^{s/2}\sqrt S\,R$, write $\psi_{XX}+Q\psi=0$. Explicitly
+\[
+ Q=\frac{K^2-2\ii s(r-1)K+\Delta(4\ii s\nu r-\lambda)}{S^2}-G^2-G_X,
+ \qquad G=s(r-1)/S+r\Delta/S^2 .
+\]
+Let $Q=\nu^2+2\nu q+Q_{0,\nu}$ and $F_X=q$, with $F-\ii s\log r\to0$ at exterior infinity. With $v=-3$ the exterior primitive is
+\begin{align}
+ F={}&-\frac{am}{2\sigma}\big[\log(r-r_+)-\log(r-r_-)\big]
+ -\frac{\ii s}{2}\big[\log(r-r_+)+\log(r-r_-)\big]\nonumber\\
+ &+\ii(s+v/2)\log(r-\ii a)+\ii(s-v/2)\log(r+\ii a).
+ \label{eq:F}
+\end{align}
+The two separate horizon logs matter on the interior interval. At $b$, $\Delta(b)=2\ii a$ and $X''(b)=-1$. Set $\kappa=s/2-v/4=-1/4$. Direct Laurent expansion gives
+\begin{equation}
+ 2q=\frac{2\ii\kappa}{\delta}+O_j(|\delta|^{-1/2}),\qquad
+ Q_{0,\nu}=\frac{3}{16\delta^2}+O_j(|\delta|^{-3/2}).
+ \label{eq:jets}
+\end{equation}
+Indeed $G=1/(4\delta)+O_j(|\delta|^{-1/2})$ and the remaining frequency-independent rational terms are $O_j(|\delta|^{-1})$. The angular remainder is bounded uniformly in large $\nu$. Derivatives with respect to $X$ cost at most one inverse power of $|\delta|$ per derivative by the convergent expansions in $\sqrt{\delta}$. On the right paths take $F=\ii\kappa\log\delta+\Fb+O_j(\sqrt{|\delta|})$ with the branch specified in Sec.~\ref{sec:inner}.
+
+Write $J_\mp$ for the unit single-wave solutions $\psi\sim e^{\mp\ii\nu X}r^{\pm s}$ with their full asymptotic expansions. Let $H$ correspond to $R\sim\Delta^{-s}e^{-\ii(\nu-m\Omega_H)X}$ at the outer horizon. In $H=Y_{\rm in}J_-+Y_{\rm out}J_+$ the overall horizon normalization cancels. The probability is $|\mathcal C|^2|Y_{\rm out}/Y_{\rm in}|^2/(256\nu^8)$.
+
+\section{Three paths on the physical continuation}
+Use the same lower-half-plane determinations of the horizon logs on all the paths. Each path is described outward from $b$. A sign $\eta$ denotes the wave $e^{\eta\ii\nu X}$: $\eta=-1$ for $H,J_-$ and $\eta=+1$ for $J_+$. We need its exponential to decrease outward.
+\begin{enumerate}
+\item For $J_-$ use $r=-\ii y$, $a<y<\infty$. Here
+\[
+ \frac{\dd\Imm X}{\dd y}=-\frac{(a^2-y^2)^2}{(a^2-y^2)^2+4y^2}<0 .
+\]
+This is the lower infinity continuation of the incident wave.
+\item For $J_+$ use $r=t-\ii a$, from $t=0$ to a large fixed $\Lambda$. Along this segment
+\[
+ \frac{\dd\Imm X}{\dd t}=\Imm(1+2r/\Delta)=\frac{2a t^2}{|\Delta|^2}>0.
+\]
+Turn vertically upwards on $\Ree r=\Lambda$ and follow it to infinity. For large $\Lambda$, $|2r/\Delta|<1/2$ uniformly there, so $\dd\Imm X/\dd\Imm r>1/2$.
+\item For $H$ use the quarter-circle $r=ae^{\ii\phi}$, $-\pi/2<\phi\le0$, followed by the lower lip of the real segment $a\le r<r_+$. Since $r_-r_+=a^2$, its starting point $a$ is between the horizons. On the circle,
+\[
+ \frac{S}{\Delta}=\frac{a\cos\phi}{a\cos\phi-1},\qquad
+ \frac{\dd\Imm X}{\dd\phi}=\frac{a^2\cos^2\phi}{a\cos\phi-1}<0.
+\]
+On the real segment $\Imm X=-\pi A_+$ and $\Ree X$ decreases to $-\infty$. The regular analytic factor of the ingoing Frobenius wave crosses a lower semicircle about $r_+$. Changing the argument of the Frobenius power changes its scalar normalization. It cannot add the outgoing Frobenius solution.
+\end{enumerate}
+To specify a common determination, cut each horizon logarithm horizontally
+to the left of its horizon, taking the lower lip on the interior interval.
+Cut $\log(r-b)$ horizontally left from $b$, and $\log(r-\ii a)$ horizontally
+left from $+\ii a$. Their sum defines $\log S$, hence $\sqrt S$.
+The incident wave can be continued from the exterior through the lower
+quadrant at large radius to the negative imaginary axis below $b$.
+The outgoing wave turns up to infinity at large positive real part.
+The horizon solution reaches the interior interval on a lower semicircle
+about $r_+$. Each follows the specified logs, with no winding about a
+horizon. In the small disk at $b$ the passages between the three rays
+run on the right side of the leftward cut. Analytic uniqueness of the
+original radial equation on these continuations agrees with the local
+choices of $\sqrt S$ and $F$. In particular the horizon line can be compared
+to both infinity lines on the same exterior continuation.
+
+\paragraph{Exact straight segments at the optical point.}
+The analytic coordinate $w$ defined by $w^2=-2\delta$ and $w'(b)=1$
+is one-to-one on a neighborhood of $b$. Fix a disk $|w|<r_0$ inside
+this chart. On each of the three original paths choose a point $r_e$
+just after $b$, and write $w_e=w(r_e)$, $\delta_e=-w_e^2/2$. Replace
+the part before $r_e$ by
+\[
+ r(\tau)=w^{-1}(\tau w_e),\qquad \delta(r(\tau))=\tau^2\delta_e,
+ \qquad 0<\tau\le1 .
+\]
+This joins the original path at exactly the same point. For the incident,
+outgoing and horizon paths respectively, the preceding strict derivative
+identities give $\Imm\delta_e<0$, $\Imm\delta_e>0$ and $\Imm\delta_e<0$.
+Consequently each replacement obeys
+\[
+ \eta\,\dd\Imm X= m_e |\dd X|,\qquad
+ m_e=|\Imm\delta_e|/|\delta_e|>0 .
+\]
+All three $r_e$ are fixed before $\nu$ is chosen. Their minimum margin is
+strictly positive for this $j$. The original tangent directions in $w$
+are $-\pi/2,0,0$. Thus we may choose the endpoints so that the replacement
+angles are $-\pi/2-\epsilon_-$, $-\epsilon_+$ and $+\epsilon_H$, with
+each $0<\epsilon_e<\pi/12$. Indeed the sign of $\Imm(-w^2)$ selects
+the indicated side of each tangent. Both the old and new segments lie
+in an arbitrarily narrow sector about that tangent and are homotopic
+there with the origin excluded and the same limiting approach sector.
+Corners cause no change in the continued solution. This construction
+specifies the three decay sectors without a frequency-dependent contour
+deformation.
+
+
+\section{Propagation from the physical boundaries}\label{sec:outer}
+Fix $j$ throughout. Frequencies and lengths are dimensionless in this
+section. Cut each straight segment at $|\delta|=L/\nu$, where
+$L\ge L_0$ and $L/\nu<\min_e |\delta_e|$. Write $P=\nu X+F$,
+$p=P_X=\nu+q$, and $V_\eta=(\nu/p)^{1/2}e^{\eta\ii P}$,
+using the square root near one. The comparison equation for these waves
+has potential $Q-E$, with
+\[
+ E=Q_{0,\nu}-q^2+\tfrac34(p_X/p)^2-\tfrac12p_{XX}/p .
+\]
+We establish the following estimates for every outward path, with constants
+independent of $L$ and $\nu$ for $L_0,\nu$ sufficiently large:
+\begin{align}
+ |p|&\ge\nu/2,\qquad
+ I=\int_{\rm cut}^{\rm end}|E/p|\,|\dd X|
+       \le C_j(L^{-1}+\nu^{-1}),\label{eq:outerint}\\
+ \eta\Imm[P(t)-P(x)]&\ge-B_j\qquad(t\text{ farther out than }x).
+ \label{eq:progress}
+\end{align}
+Here and below an integral with an infinite endpoint denotes its improper
+limit along the specified path.
+
+\paragraph{Uniformity of the coefficients.}
+Set $\lambda_0=\lambda-2va\nu$. The angular input in Sec.~1 puts
+$\lambda_0$ in one bounded real interval for all large $\nu$. Explicitly,
+\begin{align*}
+ q&=-am/S-\ii s(r-1)/S+\Delta(2\ii sr-va)/S^2,\\
+ Q_{0,\nu}&=[a^2m^2+2\ii s(r-1)am-\lambda_0\Delta]/S^2-G^2-G_X .
+\end{align*}
+These rational functions depend on the frequency only through
+$\lambda_0$ in the second line. In the fixed $w$-disk the pole orders,
+together with the leading coefficients in \eqref{eq:jets}, give
+$|\partial_X^k q|\le C_j\rho^{-1-k}$ for $0\le k\le2$ and
+$|Q_{0,\nu}|\le C_j\rho^{-2}$, with $\rho=|\delta|$.
+For example $\partial_X=-w^{-1}\partial_w$ and the pole-subtracted
+functions are analytic on a slightly larger disk. Their suprema on the
+closed smaller disk times the closed interval of angular remainders
+are finite. Away from this disk the same compactness applies on every
+fixed finite path segment avoiding the endpoints. At infinity the
+rational expressions give $q=\ii s/r+O_j(r^{-2})$,
+$q_X=O_j(r^{-2})$, $q_{XX}=O_j(r^{-3})$, $Q_{0,\nu}=O_j(r^{-2})$.
+At $r_+$ let $A_+=r_+/\sigma$ and put
+\[
+ p_H=\nu-m\Omega_H-\frac{\ii s}{2A_+},\qquad
+ \Omega_H=a/(2r_+).
+\]
+Using $S(r_+)=2r_+$ in $Q$ gives $Q(r_+)=p_H^2$ identically.
+The rational formulas extend in $r$ to this endpoint. There
+$Q_{0,\nu}-q^2$, $q_X$ and $q_{XX}$ all vanish to at least first
+order in $r-r_+$. Dividing by $r-r_+$ yields bounded functions on
+the closed interval and the compact angular parameter set. This gives a
+uniform integrable bound with $|\dd X|\asymp_j |\dd r|/|r-r_+|$.
+
+On the cut segment $|q|/\nu\le C_j/L$ and elsewhere $q$ is bounded.
+Choose $L_0$ and then $\nu_0$ to obtain $|p|\ge\nu/2$. The three
+contributions to $|E/p|$ on the straight segment are bounded by
+$C_j[(\nu\rho^2)^{-1}+(\nu^3\rho^4)^{-1}+(\nu^2\rho^3)^{-1}]$.
+Integrating $|\dd X|=\dd\rho$ from $L/\nu$ gives
+$O_j(L^{-1}+L^{-3}+L^{-2})$. The other segments above contribute
+$O_j(\nu^{-1})$ in total. This proves \eqref{eq:outerint}.
+
+On the straight segment take $C_j/L_0<\min_e m_e/2$. Then
+$\eta\Imm(p\,\dd X)\ge0$. On the vertical ends at infinity the
+same sign holds by $X_r\to1$ and $p/\nu\to1$. On the horizon end
+$\dd X<0$ is real, $\eta=-1$, and
+$\Imm p\to-s/(2A_+)>0$. These end neighborhoods can be chosen
+independently of large real $\nu$, since $\Imm p=\Imm q$.
+On the remaining fixed compact pieces $\eta\Imm(\nu\,\dd X)\ge0$.
+One may take $B_j$ to be the sum of $\int|q\,\dd X|$ on those pieces.
+This proves \eqref{eq:progress} across all joins.
+
+\paragraph{The endpoint-normalized solution.}
+Parametrize the path in order, using $X(t)$ as its local coordinate.
+Variation of parameters with $W_X(V_-,V_+)=2\ii\nu$ gives
+the following equation for $v=\psi/V_\eta$:
+\[
+ v(x)=1+\int_x^{\rm end}
+ \frac{1-e^{2\eta\ii(P(t)-P(x))}}{2\eta\ii p(t)}
+ E(t)v(t)\,\dd X(t).
+\]
+The kernel norm is bounded by $k(t)\,|\dd X(t)|$ with
+$k=(1+e^{2B_j})|E/p|/2$. Integration over the ordered $n$-simplex
+bounds the $n$th iterate on bounded functions by
+$(\int k|\dd X|)^n/n!$, also on an infinite path by monotone
+convergence of the majorant. The convergent series gives a unique
+bounded $v$ with $\|v-1\|_\infty\le\exp(\int k|\dd X|)-1$.
+The kernel vanishes on the diagonal. Its $X(x)$ derivative divided by
+$p(x)$ has modulus at most $e^{2B_j}|E(t)/p(t)|$.
+Differentiating on compact subpaths by dominated convergence thus controls
+$v_X/p$ by the same order. The resulting solution has $v\to1$ and
+$v_X/p\to0$ at the endpoint since the remaining tail mass tends to zero.
+At the cut $p/\nu=1+O_j(L^{-1})$ and
+$|p_X|/\nu^2=O_j(L^{-2})$. Hence
+\begin{equation}
+ (\psi,\psi_X/\nu)
+ =e^{\eta\ii P}\{(1,\eta\ii)+O_j(L^{-1}+\nu^{-1})\}.
+ \label{eq:outerdata}
+\end{equation}
+All vector estimates are componentwise. For the horizon we use the
+normalization just constructed. Since $P-p_H X$ tends to a finite
+constant at that endpoint, this solution is recessive with index
+$-\ii p_H$ in $X$. For sufficiently large real $\nu$ the Frobenius
+indices differ by a nonreal number in the $r$ coordinate. The two
+modes have opposite real growth along the lower lip. This picks the
+ingoing Frobenius line, also after continuation below $r_+$ to the
+exterior. Restoring any prescribed nonzero ingoing normalization
+multiplies $H$ and its matching scalar by the same number.
+
+\paragraph{Identifying the infinity solution before taking the high-frequency limit.}
+At fixed $\nu$ the full single-wave expansion in the real exterior
+fixes each unit wave, including the outgoing wave which is algebraically
+larger there. To see that our vertical-end solutions have that expansion,
+write $v_n=e^{\eta\ii\nu X}r^{-\eta s}(1+\sum_{k=1}^n a_k r^{-k})$.
+At each order substitution cancels the next coefficient by division by
+a nonzero multiple of $2\ii\eta\nu k$ for $k\ge1$. Thus
+$R_n=(v_{n,XX}+Qv_n)/v_n=O_{n,\nu}(|r|^{-n-2})$. Choose $|r|$ large
+in the quadrant $\Ree r\ge0$, $\eta\Imm r\ge0$. Along the parallel
+$r_t=r+\eta\ii t$, $t\ge0$, one has $|X_r|\le2$ and, by the
+logarithmic derivative of $v_n$,
+$|v_n(r_t)/v_n(r_l)|\le e^{-\nu(t-l)/2}$ for $t\ge l$.
+These estimates also hold in an open neighborhood of each boundary ray
+after increasing the starting radius. For $y=\psi/v_n$ integrate
+$(v_n^2 y_X)_X=-v_n^2 R_n y$ twice from the vertical end. The absolute
+integral operator norm is at most
+\[
+ 4\int_0^\infty |R_n(r_t)|\int_0^t e^{-\nu(t-l)}\dd l\,\dd t
+ \le C_{n,\nu}|r|^{-n-1},
+\]
+using $|r_t|\ge(|r|+t)/\sqrt2$ in the quadrant. By taking the
+starting radius larger this is a contraction. Iteration is holomorphic
+in the starting point by locally uniform convergence, and gives
+$y=1+O_{n,\nu}(|r|^{-n-1})$ with bounded $y_X$ at the vertical end.
+The resulting solution and the one in \eqref{eq:outerdata} both have unit
+relative asymptotics along their common vertical tail. Their $X$-Wronskian
+is constant and tends to zero there, since both waves and their first
+derivatives decay exponentially. Their ratio tends to one, so they are
+identical. This holds for every $n$ and identifies the real-axis Jost waves
+with the required full expansions. An opposite wave on the real axis
+would differ by an oscillatory term of finite algebraic order relative
+to $v_n$ and is excluded. No estimate uniform in $n$ or $\nu$ from this
+identification is used in \eqref{eq:outerdata}.
+
+
+\section{Pulling the three waves into one local basis}\label{sec:inner}
+Let $u=\nu\delta$ and $z=2\ii u$. In $u$ the exact equation reads
+\begin{equation}
+ \psi_{uu}+
+ \left(1+\frac{2\ii\kappa}{u}+\frac{3}{16u^2}+e_\nu(u)\right)\psi=0,
+ \qquad |e_\nu(u)|\le C_j\nu^{-1/2}\big(|u|^{-1/2}+|u|^{-3/2}\big)
+ \label{eq:innererr}
+\end{equation}
+on each tip ray up to $|u|=L$, by \eqref{eq:jets}. The equation with $e_\nu=0$ is Whittaker's equation in $z$. Use the continuous arguments
+\[
+ \arg\delta=\pi+2\arg w,\qquad \arg z=3\pi/2+2\arg w .
+\]
+On the $J_-$ ray, $\arg z=\pi/2-2\epsilon_-$; it selects $f=W_{\kappa,1/4}(z)$. On the $J_+$ ray, $\arg z=3\pi/2-2\epsilon_+$; the argument of $ze^{-\ii\pi}$ is $\pi/2-2\epsilon_+$ and the selected wave is $g=W_{-\kappa,1/4}(ze^{-\ii\pi})$. On the $H$ ray, the recessive incoming wave uses principal argument $-\pi/2+2\epsilon_H$, while the determination continued from $J_-$ gives $3\pi/2+2\epsilon_H$. Thus the selected normalized wave, on the common determination, is $h=W_{\kappa,1/4}(ze^{-2\pi\ii})$. This winding refers to the local argument of the comparison functions. The construction gives paths of the actual solutions as well.
+
+On the two right rays the respective scalar factors deduced from \eqref{eq:outerdata} are
+\[
+ N_- = e^{-\ii(\nu X_b+\Fb)}(2\ii\nu)^{-\kappa},\qquad
+ N_+ = e^{+\ii(\nu X_b+\Fb)}(-2\ii\nu)^{\kappa}.
+\]
+Use principal powers of the constants $\pm2\ii\nu$. For the horizon solution with the normalization $H/V_-\to1$ at
+the horizon end, take $N_H=e^{2\pi\ii\kappa}N_-$: the logarithm of
+$z$ for $h$ differs by $-2\pi\ii$ from the continuous incoming
+determination. Here $F$ on all three approaches is continued on the
+common right-hand sheet. A different horizon normalization changes
+$N_H$ proportionally. To check both data at the cut, the exponent
+$F-\ii\kappa\log\delta-\Fb$ is $O_j(\sqrt{L/\nu})$ there.
+After extracting each $N$, the power and exponential left in
+\eqref{eq:outerdata} are exactly the leading Whittaker wave on that
+ray. The unit Whittaker expansion has relative error $O(1/L)$,
+and its $u$ derivative divided by that leading wave is
+$\eta\ii+O(1/L)$. The error in both cut data is therefore at most
+$C_j |v_{\rm lead}(L)|(L^{-1}+\sqrt{L/\nu})$, where $v_{\rm lead}$
+denotes the leading recessive exponential times its power.
+\href{https://dlmf.nist.gov/13.19.E3}{DLMF, Eq.~13.19.3}.
+
+\paragraph{One weighted estimate up to the physical comparison point.}
+We prove convergence of the value and the $u$ derivative simultaneously.
+Take $u_*=-1/2$ on the sheet with $w=+1/\sqrt\nu$. For each cut ray
+choose a fixed large $T$ and join its point $|u|=T$ to $u_*$ in the
+annulus $1/2\le |u|\le T$. More explicitly, use the circular arc at
+radius $T$ taking the continuous $\arg u$ from its ray value to $\pi$,
+then the radial segment to $u_*$. This uniquely lifts to
+$w=\nu^{-1/2}\sqrt{-2u}$ with $w(u_*)>0$. The three arcs use the
+continuous arguments specified above. They stay in the original local
+$w$-disk for all sufficiently large $\nu$; thus their endpoints give
+the same ordinary $r$. Write the paths in order \emph{outward} from $u_*$
+through the annulus and along the ray to $|u|=L$.
+
+For the model equation write $Y=(y,y_u)^{\mathsf T}$, and form the
+fundamental matrix $\Phi=(Y_0,Y_1)$ with respectively the recessive and
+a growing solution on the chosen cut ray. The pairs for the incident,
+outgoing and horizon rays can be taken as $(f,g),(g,f),(h,g)$,
+respectively. The explicit formulas in the next section give nonzero,
+constant determinants in all three cases. On the ray $u=t e^{\ii\theta}$
+the sectorial asymptotics and their differentiated forms give
+\[
+ \|Y_0(t)\|_\infty\le C\mu(t),\qquad
+ \|Y_1(t)\|_\infty\le C/\mu(t),\qquad
+ \mu(t)=e^{-\gamma(t-T)}(t/T)^k .
+\]
+Here $\gamma=|\sin\theta|>0$ and $k=\kappa$ for an incoming wave,
+$k=-\kappa$ for an outgoing wave. The strict angles ensure that the
+unit large-argument expansions hold on a slightly wider sector; the
+derivatives follow by Cauchy's formula applied to the remainders after
+removing the explicit exponential and power. Take $T>1+|k|/\gamma$,
+increasing it to enter these sectors' asymptotic ranges. Extend $\mu=1$
+over the compact part and increase $C$ to include the suprema there.
+Thus $\mu$ is nonincreasing outward and all these constants depend on
+the fixed path, never on $L$ or $\nu$.
+
+For ordered points $x\preceq t$ the adjugate formula now gives
+\begin{equation}
+ \frac{\mu(t)}{\mu(x)}\,
+ \|\Phi(x)\Phi(t)^{-1}\|_\infty
+ \le \frac{2C^2}{|\det\Phi|}
+ \left[1+\frac{\mu(t)^2}{\mu(x)^2}\right]\le B .
+ \label{eq:weightedtransfer}
+\end{equation}
+Indeed each entry before weighting is the difference of two products
+divided by the determinant. Their bounds are $C^2\mu(x)/\mu(t)$ and
+$C^2\mu(t)/\mu(x)$; the matrix infinity norm takes at most two entries
+per row. This estimate propagates arbitrary Cauchy vectors and applies
+across the join to the compact path.
+
+Let $Y$ be the exact physical vector after division by the scalar specified
+at the cut. By \eqref{eq:outerdata} and the cut comparison above,
+$\|Y(L)-Y_0(L)\|_\infty\le C\mu(L)(L^{-1}+\sqrt{L/\nu})$.
+Let $Z=Y-Y_0$, $S_0(x,t)=\Phi(x)\Phi(t)^{-1}$ and let $E_\nu$
+be the matrix with sole nonzero entry $(E_\nu)_{21}=-e_\nu$.
+The exact inward identity is
+\[
+ Z(x)=S_0(x,L)Z(L)
+       -\int_x^L S_0(x,t)E_\nu(t)[Y_0(t)+Z(t)]\,\dd t ,
+\]
+where $\dd t$ in this formula denotes the complex $u$ differential.
+On the ray \eqref{eq:innererr} is integrable with mass at most
+$C_j\nu^{-1/2}(2\sqrt L+2/\sqrt T)$. On the fixed annular path
+the convergent expansions in $w$ give the same pointwise bound
+\eqref{eq:innererr} and mass $O_j(\nu^{-1/2})$. In particular
+$I_{\rm in}=\int\|E_\nu\|_\infty|\dd u|\le C_j\sqrt{L/\nu}$.
+For $d=\sup\|Z\|_\infty/\mu$ along this finite path,
+\eqref{eq:weightedtransfer} gives
+\[
+ d\le BC(L^{-1}+\sqrt{L/\nu})+B I_{\rm in}(C+d).
+\]
+With $L=\nu^{1/3}$, $BI_{\rm in}\le1/2$ eventually, so the last term
+containing $d$ is absorbed on the left. Since $\mu(u_*)=1$, taking
+the largest constant and threshold for the three paths proves
+\begin{equation}
+ \max_{(J,N,v)=(J_-,N_-,f),\,(J_+,N_+,g),\,(H,N_H,h)}
+ \left\|(J/N-v,\ \partial_u(J/N-v))(u_*)\right\|_\infty
+ \le C_j\nu^{-1/3}.
+ \label{eq:physicaldata}
+\end{equation}
+The endpoint solutions in this estimate came from the physical infinity
+series and the ingoing Frobenius line. Equation~\eqref{eq:physicaldata}
+therefore supplies the input to the Wronskian division in the Letter.
+
+\section{The physical Wronskian ratio}
+At $\kappa=-1/4$ one can do the local continuation without a general Stokes formula. In the determinations just fixed, the unit recessive functions on the two right rays are
+\[
+ f(z)=\sqrt\pi\,z^{1/4} e^{z/2}\erfc(\sqrt z),\qquad
+ g(z)=e^{-\ii\pi/4}z^{1/4} e^{z/2}.
+\]
+Substitution verifies their equation and the standard large-argument expansions verify their unit coefficients. In particular $\Wr_z(f,g)=e^{-\ii\pi/4}$. Under one clockwise circuit, $z^{1/4}\mapsto-\ii z^{1/4}$ and $\erfc(-\sqrt z)=2-\erfc(\sqrt z)$. Consequently
+\[
+ h=\alpha f+\beta g,\qquad
+ \alpha=\ii,\qquad \beta=-2\ii e^{\ii\pi/4}\sqrt\pi,\qquad
+ \frac{\beta}{\alpha}=-2e^{\ii\pi/4}\sqrt\pi.
+\]
+All three Wronskians needed below are nonzero in the limit. Using $W=\Wr_u$ and evaluating everything at the same ordinary point gives the exact identity
+\begin{equation}
+ \frac{Y_{\rm out}}{Y_{\rm in}}
+ =\frac{N_-}{N_+}\,
+ \frac{W(J_-/N_-,H/N_H)}{W(H/N_H,J_+/N_+)}
+ = \frac{N_-}{N_+}\left[-2e^{\ii\pi/4}\sqrt\pi+
+                         O_j(\nu^{-1/3})\right].
+ \label{eq:complex}
+\end{equation}
+Bilinearity and the Cauchy estimates at the end of Sec.~\ref{sec:inner} imply the second equality. Division is safe since the limiting denominator is $\alpha W(f,g)\ne0$. This controls an exponentially small amplitude \emph{relatively}: its exponential is in $N_-/N_+$ before taking the Wronskians. An absolute algebraic error estimate for waves on the real exterior alone would not give \eqref{eq:complex}.
+
+In this convention $|N_-/N_+|^2=(2\nu)^{-4\kappa}\exp(4\nu\Imm X_b+4\Imm\Fb)$. From \eqref{eq:F}, $|\Delta(b)|=2a$, $|b-\ii a|=2a$, $(r-b)^2/\delta\to-2$, and $\arg(b-r_+)-\arg(b-r_-)=-\arccos a$. These yield
+\[
+ \Imm\Fb=\frac{am\arccos a}{2\sigma}
+                -\frac52\log(2a)-\frac14\log2 .
+\]
+For completeness, the gravitational flux polynomial in these units is
+\[
+ |\mathcal C|^2=[(\lambda+2)^2+4c(m-c)] [\lambda^2+36c(m-c)]
+            +(2\lambda+3)48c(2c-m)+144\nu^2(1-a^2).
+\]
+Substituting the angular expansion in Sec.~1, the flux factor is $(9/16)\nu^{-6}[1+O_j(\nu^{-1})]$. Multiply it by $4\pi$, $2\nu$ and $\exp[4\nu\Imm X_b+4\Imm\Fb]$, then restore $\nu=M\omega$ and $a/M=j$ to obtain \eqref{eq:result}. In particular
+\[
+ -\lim_{\omega\to+\infty}\frac{\log\R_{22}}{\omega}=4MD(j).
+\]
+The bound also controls logarithmic secants of fixed nonzero frequency width. Pointwise differentiation of its remainder requires a separate estimate. The flux conventions are those of \href{https://doi.org/10.1086/153180}{Teukolsky and Press}.
+
+\section{A check that also tests the sheet}
+The leading prediction contains a phase that a flux-only test loses. In the convention for $X$ in Sec.~1, the specified choices of constant powers give
+\[
+ \arg(Y_{\rm out}/Y_{\rm in})=-2\nu\Ree X_b-2\Ree\Fb
+                              -3\pi/4+O_j(\nu^{-1/3})\pmod{2\pi}.
+\]
+For the finite part on $r=b+t$, $t\downarrow0$, take $\arg\delta\to\pi$ by continuity. To reproduce the check, let $\ell_\pm=\log(b-r_\pm)$ on the lower determination. Then
+\[
+ \Fb=-\frac{am}{2\sigma}(\ell_+-\ell_-)
+      -\frac{\ii s}{2}(\ell_++\ell_-)+\ii(s+v/2)\log(-2\ii a)
+      +\ii\kappa\log2+\kappa\pi .
+\]
+The complex Wronskian ratio was taken from a separately implemented radial integrator before taking its modulus. That integrator writes the incident and horizon solutions as $\Delta^{-s}e^{-\ii I}g$ and the outgoing one as $e^{\ii I}g$, with $I' = K/\Delta$ and $I-\nu X\to0$ at exterior infinity, and integrates the functions $g$ to a common point near $r=-ia$. If $\varpi$ denotes the ratio of the two Wronskians of these functions there, then
+$\arg(Y_{\rm out}/Y_{\rm in})=-s\arg\Delta-2\Ree I+\arg\varpi$. The signed, wrapped difference (numerical phase minus leading phase) is
+\[
+\begin{array}{c|rrrr}
+ j=0.998,\quad 2M\omega &40&85&160&320\\ \hline
+ \text{difference in radians} &0.0133851&0.0060824&0.0031856&0.0015802 .
+\end{array}
+\]
+At $2M\omega=85$ the differences at $j=0.7,0.9$ are $0.0116294,0.0072923$ radians. These deterministic finite-frequency tests check the sign and constants with a common tortoise origin; they do not supply the uniform estimate. Symbolic checks cover the path derivative identities, local operator and local Wronskian. The uniform bound in Eq.~\eqref{eq:physicaldata} follows from the analytic estimates in Secs.~\ref{sec:outer} and~\ref{sec:inner}.
+
+\paragraph{Test with a fixed horizon scalar.}
+The numerical horizon integration starts with
+$R=\Delta^{-s}e^{-\ii I}(1+O(r-r_+))$, $I'=K/\Delta$, on the
+specified sheet. For this particular solution the scalar multiplying
+$e^{2\pi\ii\kappa}N_-$ can be computed before integration. Taking
+the endpoint limit of $\psi/V_-$ using \eqref{eq:F} gives
+\[
+ C_H=(p_H/\nu)^{1/2}\sqrt{2r_+}\,
+ (r_+-\ii a)^{-(s+v/2)}(r_++\ii a)^{-(s-v/2)} .
+\]
+Indeed the horizon logarithms containing $am$ cancel in $\nu X+F-I$,
+and the remaining power of $\Delta$ cancels that of the field.
+Using $N_H=C_H e^{2\pi\ii\kappa}N_-$ tests the full complex horizon
+Cauchy vector. At $j=0.998$ and $2\nu=40,85,160,320$, the measured
+relative Euclidean errors are $0.15347,0.12204,0.09626,0.07215$,
+respectively. The horizon input is fixed by its Frobenius series;
+no complex scalar was fitted to the data at $u_*$.
+
+\paragraph{Scope.}
+At fixed subextremal spin the leading physical $(2,2)$ normalization follows from the three-wave matching estimate above. The first log-flux correction $37/(12a\omega)$ requires an error $o(1/(M\omega))$ after its subtraction. The present estimate does not reach that order. The argument here does not supply that stronger remainder, so the coefficient $37/12$ remains formal. Uniformity at $j=0$ or $j=1$ is also a different assertion.
+\paragraph{AI tools.}
+The AI tools GPT-6 Astra (OpenAI) and Claude Fable 5.2 (Anthropic) assisted with the derivations, the checks and the drafting of this Supplemental Material, as described in the AI Use Disclosure of the Letter. The author directed their use and verified the output: the derivations were made with the two tools independently, compared with the numerical results, and checked by the author.
+\end{document}

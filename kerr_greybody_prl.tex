@@ -1,0 +1,382 @@
+\documentclass[aps,prl,reprint,floatfix,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\hypersetup{pdftitle={A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes},pdfauthor={J. Abedi}}
+\newcommand{\R}{\mathcal R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\begin{document}
+\title{A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes}
+\author{J.~Abedi}
+\affiliation{Beijing Institute of Mathematical Sciences and Applications (BIMSA), Huairou District, Beijing 101408, P.~R.~China}
+\begin{abstract}
+For a Schwarzschild black hole, the energy reflected at high frequency falls exponentially on the Hawking scale. Rotation
+breaks this link. For the dominant gravitational mode of a Kerr hole at fixed spin $0<j<1$, we derive
+a reflected energy fraction $\propto(M\omega)^{-5}e^{-\omega/T_\infty}$, with
+$T_\infty^{-1}=4M[3\pi/2+j+\arccos j/\sqrt{1-j^2}]$, four times the depth of $r=-ia$ in the complex tortoise coordinate. $T_\infty$ stays finite as the Hawking temperature $T_H$ vanishes. At $j=0.998$, with rate and power
+left free, the fitted decay scale of the reflected energy is $7.87\,T_H$, as predicted, and energy ratios of modes through $(5,5)$ test the amplitudes.
+\end{abstract}
+\maketitle
+
+A black hole reflects part of an incoming wave even when the wavelength is much shorter than its gravitational radius. For
+Schwarzschild, the reflected energy fraction of scalar and gravitational waves at fixed multipole falls as $e^{-8\pi M\omega}$~\cite{Sanchez1976,Rosu1994,BIL2018},
+so its decay scale happens to equal the Hawking temperature $T_H=1/(8\pi M)$. Rotation seems at first to keep this link. Just
+above the superradiant threshold, near-extremal Kerr scattering has a band with an almost exactly thermal slope, and finite-band
+fits to ringdown spectra recover $T_H$ there~\cite{StarobinskiiChurilov1974,TeukolskyPress1974,Oshita2023,BertiReview2026}. A
+wave held near that threshold as the spin grows, however, never reaches high frequency at fixed spin, so the band says little
+about the asymptotic tail.
+
+Which scale controls the tail matters beyond scattering theory. Models of gravitational-wave echoes take the surface gravity as
+the scale of a Boltzmann reflectivity near a quantum horizon~\cite{OshitaWangAfshordi2020,WangOshitaAfshordi2020,Abedi2023GW190521,Abedi2025Echoes,AbediWindow2026},
+and an analytic echo model uses it in an interpolation for the reflection by the exterior barrier~\cite{Maggio2019}. The surface
+gravity also sets the decay of the horizon modes allowed by regularity at the future horizon~\cite{AbediAfshordi2026} and of the
+direct wave seen after merger~\cite{OshitaMaChenYang2025,Lu2026Nature}, and these signals reach us through the same barrier. In
+a capped near-horizon throat, the barrier imposes its own greybody cutoff, with a scale fixed by the barrier rather than by a
+surface gravity~\cite{Abedi2026Throat}. Here we ask the question directly for Kerr: which scale governs the energy that a Kerr
+barrier reflects at asymptotically high frequency?
+
+We send in a single gravitational mode $(s,\ell,m)=(-2,\ell,m)$, impose ingoing boundary conditions at the horizon, and ask how
+much energy returns to infinity as $\omega\to+\infty$. We write $\R_{\ell m}=1-\Gamma_{\ell m}$ for this fraction, $M$ for the mass
+and $j=a/M$ for the dimensionless spin, and use units $G=c=\hbar=k_B=1$, so that temperatures are frequencies. Figure~\ref{fig:mechanism}
+shows the idea, known for static black holes~\cite{BIL2018}: the distance of a singularity from the real axis, in a suitable
+complex coordinate, sets an exponential decay rate. Our prediction for the decay scale is
+\begin{equation}
+ T_\infty=\frac{1}{4MD(j)},\qquad
+ D(j)=\frac{3\pi}{2}+j+\frac{\arccos j}{\sqrt{1-j^2}} .
+ \label{eq:scale}
+\end{equation}
+Between $j=0$ and $j\to1^-$, $T_\infty$ falls by only $6.4\%$, while $T_H$ falls to zero. Direct calculations of the reflected
+energy separate the two scales even where the reflected fraction is below $10^{-500}$ (Fig.~\ref{fig:scales}). A fraction
+this small will never be measured. The tail matters for what sets its rate: not the temperature of the horizon but a complex
+point of the Kerr geometry, which also enters the spectrum of highly damped quasinormal modes (QNMs) and controls the
+convergence of QNM sums. We call $T_\infty$ a temperature only because it plays the role of one in an exponential slope.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{fig1.pdf}
+\caption{How a complex depth enters real-frequency reflection. (a,b)~For the barrier $V_0\,\mathrm{sech}^2(x/w)$ the nearest
+poles lie at depth $d=\pi w/2$. The exact reflected fraction is $b/[b+\sinh^2(\pi w\omega)]$ with
+$b=\cosh^2(\pi\sqrt{V_0w^2-1/4})$ (here $V_0=1$, $w=1,2$)~\cite{KuntzPT,BoonsermVisser2011,AbediArfaei2014}. It approaches $4b e^{-4\omega d}$,
+so doubling the width doubles the magnitude of the log slope. (c)~The angles under which a point is seen from the two horizons,
+weighted by $A_\pm$ of Eq.~\eqref{eq:tortoise}, give its depth: $2\pi M$ for $r=0$ in Schwarzschild, and $6.65M$ for $r=-ia$ in
+Kerr at $j=0.9$. (d)~Level curves $\im r_*=-h$ for contour depths $h$; the critical curve crosses itself at $r=-ia$. (e)~The
+same lines in the $r_*$ plane. Lowering the contour by $h$ raises the reflected-to-incident amplitude ratio by $e^{2\omega h}$ until
+the contour meets the image of $-ia$ (star), which sets the exponential factor in Eq.~\eqref{eq:model}. The dashed line lies at
+the thermal depth $1/(4T_H)$. (f)~Depths across spins. Circles come from power-corrected, scaled-contour fluxes at $2M\omega=700$
+and $1000$. Plotting script written with AI assistance (see AI Use Disclosure).}
+\label{fig:mechanism}
+\end{figure*}
+
+\textit{Which part of the complex geometry enters the flux?}---Let $\sigma=\sqrt{1-j^2}$, $\vartheta=\arccos j$,
+$r_\pm=M(1\pm\sigma)$, $\Delta=(r-r_+)(r-r_-)$ and $A_\pm=2Mr_\pm/(r_+-r_-)$. The tortoise coordinate that is real on the
+exterior satisfies
+\begin{align}
+ r_*'&=(r^2+a^2)/\Delta,\nonumber\\
+ r_*&=r+A_+\ln\frac{r-r_+}{2M}-A_-\ln\frac{r-r_-}{2M}.
+ \label{eq:tortoise}
+\end{align}
+For $0<j<1$ the derivative has a simple zero at $-ia$, where
+$r_*(r)-r_*(-ia)=-(r+ia)^2/(2M)+O((r+ia)^3/M^2)$. The map $r\mapsto r_*$ is regular there; its inverse $r(r_*)$ has a
+square-root branch point.
+
+Continue Eq.~\eqref{eq:tortoise} below the horizons without winding. At $-ia$ the two logarithms have arguments
+$-3\pi/4\mp\vartheta/2$, and $|r_\pm+ia|^2=2Mr_\pm$. Writing the two conjugate critical values as $r_*(\pm ia)=U\pm\ii d$, we find
+\begin{align}
+ U&=\tfrac12\left(A_+\ln\frac{r_+}{2M}-A_-\ln\frac{r_-}{2M}\right),\nonumber\\
+ d&=a+\tfrac{3\pi}{4}(A_+-A_-)+\tfrac{\vartheta}{2}(A_++A_-)
+    =MD(j).
+ \label{eq:parts}
+\end{align}
+An incident wave continued to the lower point and returned on the reflected branch picks up, for positive real $\omega$, the factor
+\begin{equation}
+ \left|e^{-2\ii\omega r_*(-ia)}\right|^2=e^{-4\omega d}.
+ \label{eq:phase}
+\end{equation}
+At $j=0.9$ the optical depth in Fig.~\ref{fig:mechanism}(c)--(e) is $6.65M$, whereas $1/(4T_H)=10.35M$. A real shift of the
+origin of $r_*$ only moves the star in panel (e) sideways: $U$ enters the phase, and the depth $d$ is what survives in the
+reflected energy.
+
+The same point appears in work on highly damped QNMs, and it helps to be precise about the overlap. Keshet
+and Ben-Meir, following Keshet and Neitzke~\cite{KN2008}, found the oblate sector and its horizon-spaced QNM poles, and already computed a reflected amplitude, by matching
+transmission and reflection amplitudes along a contour at large negative imaginary frequency~\cite{KBM2014}. Their oblate angular asymptotics cancels the quadratic term of the
+separation constant and leaves the same optical momentum $\omega r_*'$. Arnaudo and Withers identify $\pm ia$ as turning points
+[after their Eq.~(50)], use the full complex critical value [Eq.~(51)] and the real exterior bounce radius
+$r_*(r_{\rm bounce})=U$ [Eq.~(57)], and test residues of the Green function at QNM poles [Eq.~(58)]; the oblate optical points thus already control the convergence
+of a QNM representation~\cite{AW2026}. Ciattaglia, Kuntz, and Barausse independently obtain the same oblate bounce radius and add the dependence of the mode amplitudes on polar angle~\cite{CKB2026}. What is new here is the absolute, flux-normalized reflectivity at positive real frequency. The
+difference from our question is already visible in Eqs.~(13)--(14) of Ref.~\cite{KBM2014}. With $H$ the horizon monodromy
+factor and $P$ the exponential of the turning-point action on their contour, the reflected-to-incident amplitude is
+$\ii P/(H+P-1)$. The pole condition $H=1-P$ fixes the spacing of the highly damped modes as $P\to0$, while the reflected
+amplitude keeps $P$ in its numerator. A residue involves the frequency derivative of a Wronskian at a pole; the flux involves a
+ratio of incoming and outgoing amplitudes at positive real frequency, and continuing an asymptotic formula from one frequency
+direction to the other requires control of its Stokes coefficients. Equation~\eqref{eq:phase} therefore only fixes the
+candidate exponential. To identify it in the flux one must also match the local amplitude to the physical boundary conditions.
+
+The Schwarzschild value follows from $D(0)=2\pi$. In the order of limits used here, high frequency first at fixed $j$ and then
+$j\to1^-$, Eq.~\eqref{eq:scale} gives $T_\infty\to[(6\pi+8)M]^{-1}$, whereas $T_H=\sigma/[4\pi M(1+\sigma)]$ vanishes. The
+ordering holds for every $0<j<1$: with $j=\sin\theta$,
+$(T_H^{-1}-T_\infty^{-1})/(4M)=(\pi/2+\theta)/\cos\theta-\pi/2-\sin\theta>0$, because $\cos\theta<1$ and $\sin\theta<\theta$.
+
+For static black holes, Basha, Itzhaki, and Liram showed that the curvature singularity sets the decay rate: the scalar
+reflection amplitude falls as $e^{-(T_H^{-1}-T_-^{-1})\omega/2}$, where $T_-$ is the temperature of the inner horizon, if any,
+so the energy rate $T_H^{-1}-T_-^{-1}$ is four times the depth of $r=0$~\cite{BIL2018}. Charge alone thus separates the
+reflection scale from $T_H$: on Reissner--Nordstr\"om $T_H^{-1}-T_-^{-1}=8\pi M$, the Schwarzschild value. With the two Kerr
+horizons the same combination is again $4\pi(A_+-A_-)=8\pi M\simeq25.13M$, at every spin. Rotation does more, because it
+moves the critical point of $r_*$ from $r=0$ to $r=-ia$: $4MD(j)$ is $26.10M$ at $j=0.7$ and $26.84M$ at $j=0.998$, between
+the static value and their bound $1/T_H$. In the units of Table~\ref{tab:fit} the static value is $4\pi\simeq12.566$; the
+fitted rates lie $3.8\%$ to $6.8\%$ above it.
+
+\begin{figure*}[t]
+\includegraphics[width=.92\textwidth]{reflection_scales.pdf}
+\caption{(a)~Decay scales in units of the Schwarzschild Hawking temperature $T_H(0)=1/(8\pi M)$. The circles show
+$4\pi/\widehat B$, the scale fitted to real-axis fluxes with both the exponential rate and the power left free
+(Table~\ref{tab:fit}); the two highest spins nearly coincide. (b)~Energy reflected at $j=0.998$ relative to its value at
+$x=2M\omega=12$, for the seven real-axis fluxes. Both lines start at that point. The solid line is Eq.~\eqref{eq:model}; the
+dashed line continues a constant slope $-1/T_H$. (AI-assisted plotting script.)}
+\label{fig:scales}
+\end{figure*}
+
+\textit{From the local connection to reflected energy.}---For large positive $c=a\omega$ the oblate separation eigenvalue is
+$A_{s\ell m}=-c^2+2qc+O(1)$ with integer $q$~\cite{CO2005,COW2019}. Put $\kappa=s/2-(q-m)/4$. Rescaling the radial Teukolsky
+function $R(r)$ to $\psi=\Delta^{s/2}\sqrt{r^2+a^2}R$ gives a wave equation in $r_*$. Near the branch point, with
+$\delta=r_*-r_*(-ia)$ and $\omega\delta$ held fixed, it becomes
+\begin{equation}
+ \psi''+\left(\omega^2+\frac{2\ii\kappa\omega}{\delta}
+                      +\frac{3}{16\delta^2}\right)\psi=0,
+ \label{eq:local}
+\end{equation}
+where primes now denote tortoise derivatives. In $z=2\ii\omega\delta$ this is Whittaker's equation with $\mu=1/4$. Continuing
+it clockwise around the branch point and using the duplication formula gives the squared local mixing coefficient
+$|\beta/\alpha|^2=2^{1-4\kappa}\pi/\Gamma(1/2-2\kappa)^2$~\cite{DLMF}. Co-rotating modes $\ell=m\ge2$ have $q=m-3$, so
+$\kappa=-1/4$ and the multiplier is $4\pi$.
+
+Let $Y_{\rm in}$ and $Y_{\rm out}$ be the incident and reflected coefficients of the horizon-ingoing solution in the radial
+Teukolsky basis. The energy fraction is then $|C|^2|Y_{\rm out}/Y_{\rm in}|^2/(256\omega^8)$, where $C$ is the
+Teukolsky--Starobinsky constant~\cite{Teukolsky1972,TeukolskyPress1974}, and on the co-rotating sequence
+$|C|^2\sim144M^2\omega^2$~\cite{CTdC2021}. The outer waves carry a transport phase $F$, generated by the terms of the radial
+potential linear in $\omega$ (End Matter). Near the branch point $F=\ii\kappa\ln\delta+F_{\rm b}+o(1)$. The logarithm contributes
+$(2\omega)^{-4\kappa}$ to the squared amplitude, so the flux factor supplies $\omega^{-6}$, transport supplies $\omega^{+1}$, and
+every co-rotating mode should share the power $\omega^{-5}$. On this sequence, in units $M=1$,
+$\im F_{\rm b}=jm\vartheta/(2\sigma)-(5/2)\ln(2j)-(1/4)\ln2$. Multiplying $e^{4\im F_{\rm b}}$ by the local multiplier, the transport
+power and the flux factor, and restoring $M$, we obtain
+\begin{equation}
+ \R^{(0)}_{22}
+ =\frac{9\pi}{4096j^{10}}e^{4j\vartheta/\sigma}
+    (M\omega)^{-5} e^{-4MD(j)\omega}
+ \label{eq:model}
+\end{equation}
+for the dominant mode, as $\omega\to+\infty$ at fixed $0<j<1$. Each co-rotating mode $\ell=m$ has its own local prediction,
+$\R^{(0)}_{mm}=\R^{(0)}_{22}e^{2(m-2)j\vartheta/\sigma}$. Because of the factor $j^{-10}$, Eq.~\eqref{eq:model} cannot be continued to
+$j=0$, and the finite value of $T_\infty$ at $j\to1$ is a limit taken after $\omega\to\infty$.
+
+For the physical $(2,2)$ wave, with the large-frequency expansion of the angular eigenvalue~\cite{COW2019,CTdC2021} as input,
+the Supplemental Material~\cite{SM} gives $\R_{22}/\R^{(0)}_{22}=1+O_j((M\omega)^{-1/3})$.
+The proof continues the unit incident, unit outgoing and horizon-ingoing solutions
+to a common point near $r=-ia$ and bounds both their values and their first
+derivatives after the transport factors are removed. The Wronskian bound in
+the End Matter transfers that error to the reflected energy. The real-frequency
+calculations below test the rate and the absolute normalization.
+
+\begin{figure*}[t]
+\includegraphics[width=.92\textwidth]{fig_mode_ratios.pdf}
+\caption{(a)~Adjacent co-rotating modes and (b)~their second log difference, against $1/c$ (top axis: $c=a\omega$). Dashed lines
+show the first-order predictions, 5 and 0. Filled symbols come from a complex integration window around the optical point, and
+open symbols from the real-axis equation in arbitrary precision; where both exist ($c=18$ and $40$) the plotted ordinates differ by at most $2\times10^{-4}$.
+Insets enlarge $c\ge70$. The $j=0.9$ real-axis value at $c=4.5$ lies outside the displayed range. (AI-assisted plotting script.)}
+\label{fig:modes}
+\end{figure*}
+
+\textit{Measuring the exponent without prescribing it.}---We integrated the horizon-ingoing solution along real $r$, starting
+from a Frobenius series at the horizon and matching two large-radius solutions through Wronskians. The angular eigenvalue came
+from Leaver's continued fraction~\cite{Leaver1985}. Because the reflected amplitude is computed directly, a tiny reflected signal
+survives even when the transmitted energy rounds to unity at ordinary precision. Let $x=2M\omega$ and $y(x)=\ln\R_{22}$. We fit
+$y=u-Bx-p\ln x$ to three frequencies with all three parameters free. For $x_i<x_j$ put $s_{ij}=[y(x_i)-y(x_j)]/(x_j-x_i)$ and
+$g_{ij}=\ln(x_j/x_i)/(x_j-x_i)$; eliminating $u$ and $p$ gives
+\begin{equation}
+ \widehat B=\frac{s_{23}g_{12}-s_{12}g_{23}}{g_{12}-g_{23}},
+ \qquad \widehat p=\frac{s_{12}-s_{23}}{g_{12}-g_{23}} .
+ \label{eq:fit}
+\end{equation}
+The fit uses only frequencies and unscaled fluxes. Three points fix three parameters exactly, so we test its sensitivity in two
+other ways: by changing the frequencies, and by predicting a fourth point.
+
+\begin{table}[t]
+\caption{Finite-window estimates from Eq.~\eqref{eq:fit} applied to real-axis fluxes. The wide triplet is $(20,40,85)$, with 24
+replacing 20 at $j=0.998$; the high triplet is $(40,70,85)$. Fluxes for $j\le0.99$ come from earlier runs of the same solver. The last two columns give the geometric and the Hawking predictions
+for $B$.}
+\label{tab:fit}
+\begin{ruledtabular}
+\begin{tabular}{cccccc}
+$j$&$\widehat B_{\rm wide}$&$\widehat B_{\rm high}$&$\widehat p_{\rm high}$&$2D(j)$&$1/(2MT_H)$\\
+\hline
+0.700 &13.0438&13.0492&5.37&13.0523&15.0814\\
+0.900 &13.2890&13.2921&5.26&13.2942&20.6978\\
+0.990 &13.4069&13.4096&5.23&13.4115&50.8235\\
+0.998 &13.4182&13.4203&5.22&13.4221&105.6788\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+At all four spins the high-triplet rate lies within $2.4\times10^{-4}$ of $2D(j)$ in relative terms (Table~\ref{tab:fit}). The
+fitted powers are $5.22$--$5.37$ for the high triplet and $5.35$--$5.70$ for the wide one; their distance from five shows how
+large the unresolved subleading terms still are at these frequencies. Most of the small deficit in $\widehat B$ is the first
+correction discussed below. Subtracting its predicted value $37/(12c)$, $c=jx/2$, before fitting brings the high-triplet rate
+within $(1.5$--$6.4)\times10^{-5}$ of $2D(j)$ and the power to $5.02$--$5.08$. The wide fits predict the omitted $y(70)$ within
+$0.019$ in natural-log units at all four spins. These are finite-window checks, and we assign no statistical error to a
+three-point interpolant.
+
+The separation is largest at $j=0.998$. There the high-triplet fit gives $\widehat T/T_H=[1/(2MT_H)]/\widehat B=105.6788/13.4203
+\simeq7.87$, while Eq.~\eqref{eq:scale} gives $T_\infty/T_H=105.6788/13.4221\simeq7.87$. We computed seven real-axis fluxes between
+$x=12$ and 85. Raising the precision from 154--606 to 186--638 decimal digits, enlarging the matching radius by 20\% and
+shortening the Taylor step together changed every $\ln\R_{22}$ by less than $2\times10^{-114}$. Evaluating the same solution through the
+flux transmitted into the horizon, a test of flux conservation, agrees within $4\times10^{-101}$. A separately implemented solver,
+which integrates on complex contours displaced toward the optical point, agrees within $1.3\times10^{-8}$ and $1.8\times10^{-6}$ for its
+two settings. These checks concern the fluxes themselves; the larger
+uncertainty in the decay rate comes from the finite frequency range. Between the two ends of that range the reflected energy
+falls by 430 decimal orders of magnitude, whereas a Hawking slope from the same starting point would give 3350. At $x=85$ we find
+$\ln\R_{22}=-1160.51394$, against $-1160.58820$ from Eq.~\eqref{eq:model}, so $\R_{22}/\R^{(0)}_{22}=1.077$. This tests the absolute
+normalization, which the anchored curves of Fig.~\ref{fig:scales}(b) do not.
+
+A harder test lets the power absorb an incorrect exponential. At $j=0.998$ we fix $B$ to each prediction in turn and fit $u$ and
+$p$ to the endpoints $x=40$ and 85. At the withheld, interpolated point $x=70$ the geometric rate misses the log flux by $0.00618$. With the Hawking rate the
+power-law factor would have to grow as $x^{5502.6}$, and the fit still misses by $314.5$, about 137 decimal orders of magnitude. This comparison tests the shape of the spectrum and leaves its normalization aside.
+
+At higher frequencies a displaced integration window factors out $e^{-2Dx}$ to control the dynamic range. After the predicted
+power $x^{-5}$ is removed, the endpoint slopes over $700\le x\le1000$ agree with the geometric rate to $2.7\times10^{-6}$ in
+relative terms at five spins between $0.3$ and $0.99$. Since this method inserts the depth, it is a consistency test of the scaled
+solution; Table~\ref{tab:fit} uses fluxes obtained without it. A separately implemented radial solver, which reproduces our
+arbitrary-precision values at $j=0.998$ for $x=85$ and 160, extends the unscaled fluxes to $x=1000$. A free three-point fit at
+$x=(320,700,1000)$ gives $\widehat B=13.42210$, within $1.3\times10^{-6}$ of $2D(j)$, and $\widehat p=5.02$.
+
+\textit{An amplitude test across modes.}---Taking the ratio of fluxes for different incident modes at the same spin and
+frequency removes the exponential altogether. For the co-rotating sequence write $\R_m=\R_{mm}$ and $L_m=\ln(\R_{m+1}/\R_m)$. Only
+the first term of $\im F_{\rm b}$ depends on $m$, and it enters the flux as $e^{4\im F_{\rm b}}$, so the leading prediction is
+$L_m\to\mathcal A(j)=2j\vartheta/\sigma$. The formal first correction to $\ln(\R_m/\R_m^{(0)})$ is $b_1^{\rm pred}(m)/c$ with
+$b_1^{\rm pred}(m)=5m-83/12$; for $m=2$ its outer and local parts are $3/2+19/12=37/12$. At $j=0.998$ and $x=85$, adding
+$37/(12c)$ to Eq.~\eqref{eq:model} reduces the log residual from $0.07426$ to $0.00156$. On the extended grid $c\ln(\R_{22}/\R^{(0)}_{22})$ falls from $3.1496$ at $x=85$ to $3.0882$ at $x=1000$, against
+$37/12=3.0833$. We treat $37/12$ as a formal coefficient: proving that it is the physical one would require a matching error
+$o(1/c)$ after its subtraction at fixed spin.
+
+Because $b_1^{\rm pred}$ grows by 5 from one mode to the next, the formal predictions plotted in Fig.~\ref{fig:modes} are
+$c(L_m-\mathcal A)\to5$ and $cK_m\to0$, with $K_m=L_{m+1}-L_m$. At $j=0.8$ and $x=100$ the predicted adjacent log ratio through
+first order is $1.84100$ for either pair. The real-axis fluxes give $L_3=1.84641$ and $L_4=1.84931$, so $\R_5\R_3/\R_4^2=1.00291$.
+This near equality tests three separately integrated gravitational modes up to $(5,5)$; it would be exact if the successive
+reflected energies formed a geometric sequence.
+
+A thermal band and a nonthermal tail can therefore live in the same classical observable, in two different experiments. Near
+extremality the throat calculation holds $(\omega-m\Omega_H)/(2\pi T_H)$ fixed, with $\Omega_H=a/(2Mr_+)$; this is the regime of
+the near-thermal finite band found in earlier work~\cite{TeukolskyPress1974,HSS2010,Oshita2023,Oshita2024}. At fixed spin and
+large positive frequency, the same wave equation instead sees a complex optical depth. That depth predicts the decay rate, and the
+local scattering amplitude together with the gravitational flux factor predicts how the returning energy is shared among modes.
+For the dominant mode the three physical boundary conditions select the local
+connection with a controlled relative error. Resolving the first correction in the
+physical flux requires a sharper estimate.
+
+\raggedbottom
+\begin{acknowledgments}
+\interlinepenalty=10000
+\textit{Acknowledgments.}---The author thanks the developers of Lean~4 and mathlib for the tools used to verify the temperature
+ordering, the Wronskian bounds and scalar integral estimates~\cite{Lean4Software,MathlibSoftware}. SymPy checked the
+radial identities, the local solutions and the algebra of the formal first correction~\cite{SymPySoftware}. FLINT, through
+python-flint, enclosed the local Whittaker multiplier in complex ball arithmetic~\cite{ArbSoftware}. The independent integrations
+used NumPy, SciPy's DOP853 solver and the angular operator from \texttt{pybhpt}~\cite{NumPySoftware,SciPySoftware,NasipakPybhpt2026}.
+This work makes use of the Black Hole Perturbation Toolkit. The calculations and figures also used mpmath and
+Matplotlib~\cite{MpmathSoftware,Hunter2007}. GPT-6 Astra (OpenAI) and Claude Fable 5.2 (Anthropic)
+assisted with the literature review, derivations, coding, numerical checks, figures and writing, as set out in the AI Use
+Disclosure below. The original idea of this work belongs solely to the author, who takes responsibility for the results.
+\end{acknowledgments}
+
+\textit{AI Use Disclosure.}---The original idea of this work belongs solely to the author. Two AI tools, the large language
+models GPT-6 Astra (OpenAI) and Claude Fable 5.2 (Anthropic), assisted with the literature review, the derivations, the writing
+and running of the computer code, the numerical checks, the plotting scripts for the figures, and the drafting and editing of
+the text. The author directed each step and verified the output. The calculations were derived with the two tools independently
+of each other, cross-checked against the numerical calculations, which use separately implemented solvers, and checked by the
+author. The author takes full responsibility for the content of this Letter and its Supplemental Material.
+
+\textit{Data availability.}---The code and data that support the findings of this Letter are openly
+available~\cite{AbediRepo2026}.
+
+\section*{End Matter}
+\textit{Transport phase.}---With $Q=\omega^2+\omega Q_1+Q_0$ the potential of $\psi''+Q\psi=0$, the outer Liouville--Green waves
+are $e^{\mp\ii(\omega r_*+F)}[1+O(\omega^{-1})]$ with $\dd F/\dd r_*=Q_1/2$. Integrating the terms linear in $\omega$ gives
+\begin{align}
+F={}&-\frac{am}{r_+-r_-}\ln\frac{r-r_+}{r-r_-}-\frac{\ii s}{2}\ln\Delta\nonumber\\
+&+\ii\Bigl(s+\frac{q-m}{2}\Bigr)\ln(r-ia)\nonumber\\
+&+\ii\Bigl(s-\frac{q-m}{2}\Bigr)\ln(r+ia),
+\label{eq:F}
+\end{align}
+with logarithms continued from large positive exterior $r$, where $\ln(r-ia)$ and $\ln(r+ia)$ are complex conjugates. At infinity $e^{\mp\ii F}\simeq r^{\pm s}$, which fixes the additive constant.
+Since $(r+ia)^2\simeq-2M\delta$ near the branch point, the last term gives $F=\ii\kappa\ln\delta+F_{\rm b}+O(\delta^{1/2})$, and
+\begin{align}
+\im F_{\rm b}={}&\frac{am\vartheta}{r_+-r_-}-\frac s2\ln(2Ma)\nonumber\\
+&+\Bigl(s+\frac{q-m}{2}\Bigr)\ln(2a)+\kappa\ln(2M).
+\label{eq:ImFb}
+\end{align}
+The first term uses $\arg(-ia-r_+)-\arg(-ia-r_-)=-\vartheta$. For $s=-2$ and $q=m-3$ this reduces to the expression quoted in the
+text; only the first term depends on $m$.
+
+\textit{A stability bound for the physical normalization.}---Measure lengths in units of $M$ and put $\nu=M\omega$, $b=-ia$,
+$u=\nu[r_*(r)-r_*(b)]$ and $z=2\ii u$. At a common ordinary point take the Cauchy data of a wave $v$ to be $(v,\partial_u v)$, and
+write $W$ for their determinant. For $(2,2)$ the local infinity waves are
+\[
+ f=\sqrt{\pi}\,z^{1/4}e^{z/2}\operatorname{erfc}(\sqrt z),\qquad g=e^{-\ii\pi/4}z^{1/4}e^{z/2}.
+\]
+Clockwise continuation gives $h=\alpha f+\beta g$ with $\alpha=\ii$ and $k=\beta/\alpha=-2e^{\ii\pi/4}\sqrt{\pi}$. In this convention
+$W(f,g)=2\ii e^{-\ii\pi/4}$, so $|W(h,g)|=2$.
+
+Let $A,B,C$ be the Cauchy data of $J_-/N_-$, $J_+/N_+$ and $H/N_H$. Here $J_\mp$ have unit incident and outgoing asymptotics
+$e^{\mp\ii\omega r_*}r^{\pm s}$ at infinity, $H$ is ingoing at the horizon, $H=Y_{\rm in}J_-+Y_{\rm out}J_+$, and
+$N_\mp=e^{\mp\ii(\nu r_*(b)+F_{\rm b})}(\pm2\ii\nu)^{\mp\kappa}$ on the sheet continued below the horizons; the horizon scalar $N_H$
+cancels. Suppose each component of $A-f$, $B-g$ and $C-h$ has modulus at most $\varepsilon$, and the reference components have
+modulus at most $K$. With $d_\varepsilon=4K\varepsilon+2\varepsilon^2$, bilinearity bounds both Wronskian errors by $d_\varepsilon$.
+For $d_\varepsilon\le1$, $|W(C,B)|\ge1$ and
+\begin{align}
+ \frac{Y_{\rm out}}{Y_{\rm in}}&=\frac{N_-}{N_+}\frac{W(A,C)}{W(C,B)},\nonumber\\
+ \left|\frac{W(A,C)}{W(C,B)}-k\right|&\le (1+2\sqrt{\pi})\,d_\varepsilon .
+ \label{eq:stability}
+\end{align}
+An error in the local data therefore controls the exponentially small reflected amplitude relatively, since its exponential is
+already in $N_-/N_+$. Then $|N_-/N_+|^2=e^{-4MD\omega+4\im F_{\rm b}}(2\omega)^{-4\kappa}$, and
+\begin{align}
+\R_{\ell m}^{(0)}={}&\frac{|C|^2}{256\omega^8}\,\frac{2^{1-4\kappa}\pi}{\Gamma(\frac12-2\kappa)^2}\nonumber\\
+&\times e^{4\im F_{\rm b}}\,(2\omega)^{-4\kappa}\,e^{-4MD\omega}.
+\label{eq:general}
+\end{align}
+For $(2,2)$, $|C|^2/(256\omega^8)\sim\frac9{16}M^2\omega^{-6}$, the multiplier is $4\pi$, $(2\omega)^{-4\kappa}=2\omega$, and
+$e^{4\im F_{\rm b}}=e^{4j\vartheta/\sigma}\,2^{-11}M^3a^{-10}$. Their product is Eq.~\eqref{eq:model}.
+
+\textit{Physical propagation and a numerical test.}---Explicit paths connect $b$ to the three boundary conditions. In units $M=1$
+they leave $b$ down the imaginary axis for the incident wave, horizontally to the right and then up to complex infinity for the
+outgoing wave, and along $r=ae^{\ii\phi}$, $-\pi/2<\phi\le0$, toward the horizon for $H$; the last path continues from $r=a$, which
+lies between the horizons, to $r_+$ below the real axis. On the arc $\dd\im r_*/\dd\phi=a^2\cos^2\phi/(a\cos\phi-1)<0$, so each wave
+decays outward along its path. On each path choose a fixed nearby endpoint $r_e$ and replace the initial
+segment by the lift of the chord $r_*-r_*(b)=\tau^2[r_*(r_e)-r_*(b)]$, $0<\tau\le1$.
+Each chord has a strict decay angle independent of frequency.
+At the cut $|u|=L$, the endpoint-normalized outer integral equation bounds
+both Cauchy data to relative scale $O_j(L^{-1})$. The inner transfer matrix
+in the recessive-wave weight carries these errors to $u=-1/2$ and adds
+$O_j(\sqrt{L/\nu})$ there~\cite{SM}.
+Choosing $L=\nu^{1/3}$ gives the physical data bound needed in Eq.~\eqref{eq:stability}.
+
+We tested the three waves separately at $u=-1/2$, on the inverse branch with $r-b\sim\sqrt{-2u/\nu}$. At $j=0.998$, as $2M\omega$
+increased from 40 to 320, the relative errors of the normalized incident and outgoing Cauchy vectors fell from $0.174$ to $0.0701$
+and from $0.243$ to $0.0892$. The horizon direction error $|W(C,h)|/(\|C\|\,\|h\|)$ fell from $0.0451$ to $0.0169$, and the error in
+the complex reflection phase from $0.0134$ to $0.00158$ rad, with a common tortoise origin in the two calculations. With the horizon
+scalar fixed by the Frobenius series rather than fitted, the error of the full horizon vector fell from $0.153$ to $0.0722$. Over this range the
+three wave errors fall as $x^{-0.44}$, $x^{-0.48}$ and $x^{-0.47}$ and the phase error as $x^{-1.03}$, consistent with the asymptotic bound. These
+finite-frequency tests probe the choice of sheet and the matching; they do not replace the uniform estimate.
+
+\textit{First correction.}---For modes with $|C|^2\propto\omega^2$, the coefficient $b_1$ of $1/c$ in $\ln(\R/\R^{(0)})$ has two parts. The next Liouville--Green term
+of the outer waves, taken as a finite part at $r=-ia$, gives $(m^2-q^2)/4+m+q-1/4$. The constants of the Weber functions that
+replace Whittaker's at the next order give $[47-12m(q-m)-9(q-m)^2]/24$. For $(2,2)$ these are $3/2$ and $19/12$, and on $q=m-3$
+their sum is $5m-83/12$.
+
+\textit{Software and AI tools.}---The solvers, fits, symbolic checks and plotting scripts used for this Letter were written and
+run with the assistance of the two AI tools named in the AI Use Disclosure, under the author's direction; the software libraries
+are listed in the Acknowledgments. The derivations were made with the two tools independently, compared with the numerical
+results, and checked by the author. The code, the computed fluxes and the saved outputs of the checks are archived in
+Ref.~\cite{AbediRepo2026}.
+
+\bibliography{kerr_greybody_prl}
+\end{document}

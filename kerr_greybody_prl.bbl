@@ -1,0 +1,498 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{43}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {S{\'a}nchez}(1976)}]{Sanchez1976}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~G.}\ \bibnamefont
+  {S{\'a}nchez}},\ }\bibfield  {title} {\bibinfo {title} {{Scattering of scalar
+  waves from a Schwarzschild black hole}},\ }\href
+  {https://doi.org/10.1063/1.522949} {\bibfield  {journal} {\bibinfo  {journal}
+  {J. Math. Phys.}\ }\textbf {\bibinfo {volume} {17}},\ \bibinfo {pages} {688}
+  (\bibinfo {year} {1976})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rosu}(1994)}]{Rosu1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.~C.}\ \bibnamefont
+  {Rosu}},\ }\href@noop {} {\bibinfo {title} {{On black hole thermal effects in
+  the scattering picture}}} (\bibinfo {year} {1994}),\ \Eprint
+  {https://arxiv.org/abs/gr-qc/9405072} {arXiv:gr-qc/9405072 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Basha}\ \emph {et~al.}(2018)\citenamefont {Basha},
+  \citenamefont {Itzhaki},\ and\ \citenamefont {Liram}}]{BIL2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Basha}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Itzhaki}},\
+  and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Liram}},\
+  }\href@noop {} {\bibinfo {title} {{High Energy Reflection Coefficients of
+  Black Holes and Branes}}} (\bibinfo {year} {2018}),\ \Eprint
+  {https://arxiv.org/abs/1808.02036} {arXiv:1808.02036 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Starobinskii}\ and\ \citenamefont
+  {Churilov}(1974)}]{StarobinskiiChurilov1974}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~A.}\ \bibnamefont
+  {Starobinskii}}\ and\ \bibinfo {author} {\bibfnamefont {S.~M.}\ \bibnamefont
+  {Churilov}},\ }\bibfield  {title} {\bibinfo {title} {Amplification of
+  electromagnetic and gravitational waves scattered by a rotating black hole},\
+  }\href {https://www.jetp.ras.ru/cgi-bin/e/index/e/38/1/p1?a=list} {\bibfield
+  {journal} {\bibinfo  {journal} {Sov. Phys. JETP}\ }\textbf {\bibinfo {volume}
+  {38}},\ \bibinfo {pages} {1} (\bibinfo {year} {1974})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Teukolsky}\ and\ \citenamefont
+  {Press}(1974)}]{TeukolskyPress1974}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont
+  {Teukolsky}}\ and\ \bibinfo {author} {\bibfnamefont {W.~H.}\ \bibnamefont
+  {Press}},\ }\bibfield  {title} {\bibinfo {title} {{Perturbations of a
+  rotating black hole. III - Interaction of the hole with gravitational and
+  electromagnetic radiation}},\ }\href {https://doi.org/10.1086/153180}
+  {\bibfield  {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf
+  {\bibinfo {volume} {193}},\ \bibinfo {pages} {443} (\bibinfo {year}
+  {1974})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Oshita}(2023)}]{Oshita2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}},\ }\bibfield  {title} {\bibinfo {title} {{Thermal ringdown of a
+  Kerr black hole: overtone excitation, Fermi-Dirac statistics and greybody
+  factor}},\ }\href {https://doi.org/10.1088/1475-7516/2023/04/013} {\bibfield
+  {journal} {\bibinfo  {journal} {JCAP}\ }\textbf {\bibinfo {volume}
+  {2023}}\bibfield  {number} {\bibinfo  {number} { (04)},\ \bibinfo {pages}
+  {013}},\ }\Eprint {https://arxiv.org/abs/2208.02923} {arXiv:2208.02923
+  [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Berti}\ \emph {et~al.}(2026)\citenamefont {Berti},
+  \citenamefont {Cardoso}, \citenamefont {Carullo}, \citenamefont {Abedi} \emph
+  {et~al.}}]{BertiReview2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Berti}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Cardoso}},
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Carullo}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Abedi}}, \emph {et~al.},\
+  }\bibfield  {title} {\bibinfo {title} {{Black hole spectroscopy: from theory
+  to experiment}},\ }\href {https://doi.org/10.1088/1361-6382/ae59e2}
+  {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf
+  {\bibinfo {volume} {43}},\ \bibinfo {pages} {123001} (\bibinfo {year}
+  {2026})},\ \Eprint {https://arxiv.org/abs/2505.23895} {arXiv:2505.23895
+  [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Oshita}\ \emph {et~al.}(2020)\citenamefont {Oshita},
+  \citenamefont {Wang},\ and\ \citenamefont
+  {Afshordi}}]{OshitaWangAfshordi2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Wang}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{On reflectivity of quantum black hole
+  horizons}},\ }\href {https://doi.org/10.1088/1475-7516/2020/04/016}
+  {\bibfield  {journal} {\bibinfo  {journal} {JCAP}\ }\textbf {\bibinfo
+  {volume} {2020}}\bibfield  {number} {\bibinfo  {number} { (04)},\ \bibinfo
+  {pages} {016}},\ }\Eprint {https://arxiv.org/abs/1905.00464}
+  {arXiv:1905.00464 [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wang}\ \emph {et~al.}(2020)\citenamefont {Wang},
+  \citenamefont {Oshita},\ and\ \citenamefont
+  {Afshordi}}]{WangOshitaAfshordi2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Wang}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Oshita}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Afshordi}},\ }\bibfield
+  {title} {\bibinfo {title} {{Echoes from quantum black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.101.024031} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {101}},\ \bibinfo
+  {pages} {024031} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/1905.00446} {arXiv:1905.00446 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ \emph {et~al.}(2023)\citenamefont {Abedi},
+  \citenamefont {Longo~Micchi},\ and\ \citenamefont
+  {Afshordi}}]{Abedi2023GW190521}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}, \bibinfo {author} {\bibfnamefont {L.~F.}\ \bibnamefont
+  {Longo~Micchi}},\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\bibfield  {title} {\bibinfo {title} {{GW190521: Search for
+  echoes due to stimulated Hawking radiation from black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.108.044047} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {108}},\ \bibinfo
+  {pages} {044047} (\bibinfo {year} {2023})},\ \Eprint
+  {https://arxiv.org/abs/2201.00047} {arXiv:2201.00047 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2025)}]{Abedi2025Echoes}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\bibfield  {title} {\bibinfo {title} {{Search for echoes on the
+  edge of quantum black holes}},\ }\href
+  {https://doi.org/10.1088/1361-6382/ae008c} {\bibfield  {journal} {\bibinfo
+  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume} {42}},\
+  \bibinfo {pages} {205004} (\bibinfo {year} {2025})},\ \Eprint
+  {https://arxiv.org/abs/2301.00025} {arXiv:2301.00025 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2026{\natexlab{a}})}]{AbediWindow2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\href@noop {} {\bibinfo {title} {{The window that survives:
+  detectability of gravitational-wave echoes after horizon backreaction}}}
+  (\bibinfo {year} {2026}{\natexlab{a}}),\ \Eprint
+  {https://arxiv.org/abs/2611.41157} {arXiv:2611.41157 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Maggio}\ \emph {et~al.}(2019)\citenamefont {Maggio},
+  \citenamefont {Testa}, \citenamefont {Bhagwat},\ and\ \citenamefont
+  {Pani}}]{Maggio2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Maggio}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Testa}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Bhagwat}},\ and\ \bibinfo
+  {author} {\bibfnamefont {P.}~\bibnamefont {Pani}},\ }\bibfield  {title}
+  {\bibinfo {title} {{Analytical model for gravitational-wave echoes from
+  spinning remnants}},\ }\href {https://doi.org/10.1103/PhysRevD.100.064056}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo
+  {volume} {100}},\ \bibinfo {pages} {064056} (\bibinfo {year} {2019})},\
+  \Eprint {https://arxiv.org/abs/1907.03091} {arXiv:1907.03091 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ and\ \citenamefont
+  {Afshordi}(2026)}]{AbediAfshordi2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Afshordi}},\ }\href@noop {} {\bibinfo {title} {{Which black hole modes ring
+  freely? Horizon regularity, the forced ringdown transient, and GW250114}}}
+  (\bibinfo {year} {2026}),\ \Eprint {https://arxiv.org/abs/2611.26591}
+  {arXiv:2611.26591 [gr-qc]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Oshita}\ \emph {et~al.}(2025)\citenamefont {Oshita},
+  \citenamefont {Ma}, \citenamefont {Chen},\ and\ \citenamefont
+  {Yang}}]{OshitaMaChenYang2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Ma}}, \bibinfo
+  {author} {\bibfnamefont {Y.}~\bibnamefont {Chen}},\ and\ \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Yang}},\ }\href@noop {} {\bibinfo {title}
+  {{Probing direct waves in black hole ringdowns}}} (\bibinfo {year} {2025}),\
+  \Eprint {https://arxiv.org/abs/2509.09165} {arXiv:2509.09165 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lu}\ \emph {et~al.}(2026)\citenamefont {Lu},
+  \citenamefont {Ma}, \citenamefont {Piccinni}, \citenamefont {Chen},\ and\
+  \citenamefont {Sun}}]{Lu2026Nature}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Lu}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Ma}}, \bibinfo
+  {author} {\bibfnamefont {O.~J.}\ \bibnamefont {Piccinni}}, \bibinfo {author}
+  {\bibfnamefont {Y.}~\bibnamefont {Chen}},\ and\ \bibinfo {author}
+  {\bibfnamefont {L.}~\bibnamefont {Sun}},\ }\bibfield  {title} {\bibinfo
+  {title} {{GW250114 reveals signatures of post-merger black-hole horizon}},\
+  }\href {https://doi.org/10.1038/s41586-026-10696-0} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nature}\ }\textbf {\bibinfo {volume} {655}},\ \bibinfo
+  {pages} {71} (\bibinfo {year} {2026})},\ \Eprint
+  {https://arxiv.org/abs/2510.01001} {arXiv:2510.01001 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2026{\natexlab{b}})}]{Abedi2026Throat}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\href@noop {} {\bibinfo {title} {{Gravitational-wave echoes and
+  greybody cutoff from logarithmic throats at a marginal-trapping threshold}}}
+  (\bibinfo {year} {2026}{\natexlab{b}}),\ \Eprint
+  {https://arxiv.org/abs/2610.40631} {arXiv:2610.40631 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Kuntz}(2026)}]{KuntzPT}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kuntz}},\ }\bibfield  {title} {\bibinfo {title} {Green function of the
+  {P\"oschl--Teller} potential},\ }\href
+  {https://doi.org/10.21468/SciPostPhys.20.4.120} {\bibfield  {journal}
+  {\bibinfo  {journal} {SciPost Phys.}\ }\textbf {\bibinfo {volume} {20}},\
+  \bibinfo {pages} {120} (\bibinfo {year} {2026})},\ \Eprint
+  {https://arxiv.org/abs/2510.17954} {arXiv:2510.17954 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Boonserm}\ and\ \citenamefont
+  {Visser}(2011)}]{BoonsermVisser2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Boonserm}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Visser}},\ }\bibfield  {title} {\bibinfo {title} {Quasi-normal frequencies:
+  Key analytic results},\ }\href {https://doi.org/10.1007/JHEP03(2011)073}
+  {\bibfield  {journal} {\bibinfo  {journal} {JHEP}\ }\textbf {\bibinfo
+  {volume} {2011}}\bibfield  {number} {\bibinfo  {number} { (03)},\ \bibinfo
+  {pages} {073}},\ }\Eprint {https://arxiv.org/abs/1005.4483} {arXiv:1005.4483
+  [math-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}\ and\ \citenamefont
+  {Arfaei}(2014)}]{AbediArfaei2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Arfaei}},\
+  }\bibfield  {title} {\bibinfo {title} {{Fermionic greybody factors in dilaton
+  black holes}},\ }\href {https://doi.org/10.1088/0264-9381/31/19/195005}
+  {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum Grav.}\ }\textbf
+  {\bibinfo {volume} {31}},\ \bibinfo {pages} {195005} (\bibinfo {year}
+  {2014})},\ \Eprint {https://arxiv.org/abs/1308.1877} {arXiv:1308.1877
+  [hep-th]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Keshet}\ and\ \citenamefont
+  {Neitzke}(2008)}]{KN2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {U.}~\bibnamefont
+  {Keshet}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Neitzke}},\ }\bibfield  {title} {\bibinfo {title} {{Asymptotic spectroscopy
+  of rotating black holes}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.78.044006} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {78}},\ \bibinfo
+  {pages} {044006} (\bibinfo {year} {2008})},\ \Eprint
+  {https://arxiv.org/abs/0709.1532} {arXiv:0709.1532 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Keshet}\ and\ \citenamefont
+  {Ben-Meir}(2014)}]{KBM2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {U.}~\bibnamefont
+  {Keshet}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Ben-Meir}},\ }\bibfield  {title} {\bibinfo {title} {{The missing asymptotic
+  sector of rotating black-hole spectroscopy}},\ }\href
+  {https://doi.org/10.1016/j.physletb.2014.09.011} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Lett. B}\ }\textbf {\bibinfo {volume} {737}},\
+  \bibinfo {pages} {379} (\bibinfo {year} {2014})},\ \Eprint
+  {https://arxiv.org/abs/1207.2460} {arXiv:1207.2460 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Arnaudo}\ and\ \citenamefont
+  {Withers}(2026)}]{AW2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Arnaudo}}\ and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Withers}},\ }\href@noop {} {\bibinfo {title} {{Bouncing and QNM convergence
+  in Kerr}}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2611.03791} {arXiv:2611.03791 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Ciattaglia}\ \emph {et~al.}(2026)\citenamefont
+  {Ciattaglia}, \citenamefont {Kuntz},\ and\ \citenamefont
+  {Barausse}}]{CKB2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Ciattaglia}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Kuntz}},\
+  and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Barausse}},\
+  }\href@noop {} {\bibinfo {title} {{Convergence of the quasinormal-mode
+  expansion of the Kerr Green function}}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2611.23110} {arXiv:2611.23110 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Casals}\ and\ \citenamefont
+  {Ottewill}(2005)}]{CO2005}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Casals}}\ and\ \bibinfo {author} {\bibfnamefont {A.~C.}\ \bibnamefont
+  {Ottewill}},\ }\bibfield  {title} {\bibinfo {title} {{High frequency
+  asymptotics for the spin-weighted spheroidal equation}},\ }\href
+  {https://doi.org/10.1103/PhysRevD.71.064025} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {71}},\ \bibinfo
+  {pages} {064025} (\bibinfo {year} {2005})},\ \Eprint
+  {https://arxiv.org/abs/gr-qc/0409012} {arXiv:gr-qc/0409012 [gr-qc]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Casals}\ \emph {et~al.}(2019)\citenamefont {Casals},
+  \citenamefont {Ottewill},\ and\ \citenamefont {Warburton}}]{COW2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Casals}}, \bibinfo {author} {\bibfnamefont {A.~C.}\ \bibnamefont
+  {Ottewill}},\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Warburton}},\ }\bibfield  {title} {\bibinfo {title} {{High-order asymptotics
+  for the Spin-Weighted Spheroidal Equation at large real frequency}},\ }\href
+  {https://doi.org/10.1098/rspa.2018.0701} {\bibfield  {journal} {\bibinfo
+  {journal} {Proc. R. Soc. A}\ }\textbf {\bibinfo {volume} {475}},\ \bibinfo
+  {pages} {20180701} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1810.00432} {arXiv:1810.00432 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{National Institute of Standards and
+  Technology}}(2026)}]{DLMF}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{National Institute of
+  Standards and Technology}}},\ }\href {https://dlmf.nist.gov/13.14.E12}
+  {\bibinfo {title} {{NIST Digital Library of Mathematical Functions}, sec.
+  13.14, {Whittaker} functions}} (\bibinfo {year} {2026}),\ \bibinfo {note}
+  {release 1.2.8}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Teukolsky}(1972)}]{Teukolsky1972}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~A.}\ \bibnamefont
+  {Teukolsky}},\ }\bibfield  {title} {\bibinfo {title} {{Rotating black holes -
+  separable wave equations for gravitational and electromagnetic
+  perturbations}},\ }\href {https://doi.org/10.1103/PhysRevLett.29.1114}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf
+  {\bibinfo {volume} {29}},\ \bibinfo {pages} {1114} (\bibinfo {year}
+  {1972})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Casals}\ and\ \citenamefont {{Teixeira da
+  Costa}}(2021)}]{CTdC2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Casals}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {{Teixeira
+  da Costa}}},\ }\bibfield  {title} {\bibinfo {title} {{The
+  Teukolsky--Starobinsky constants: facts and fictions}},\ }\href
+  {https://doi.org/10.1088/1361-6382/ac11a8} {\bibfield  {journal} {\bibinfo
+  {journal} {Class. Quantum Grav.}\ }\textbf {\bibinfo {volume} {38}},\
+  \bibinfo {pages} {165016} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2102.06734} {arXiv:2102.06734 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{SM()}]{SM}%
+  \BibitemOpen
+  \href@noop {} {}\bibinfo {note} {See Supplemental Material at [URL will be
+  inserted by publisher] for the proof of the physical matching estimate at
+  fixed spin.}\BibitemShut {Stop}%
+\bibitem [{\citenamefont {Leaver}(1985)}]{Leaver1985}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.~W.}\ \bibnamefont
+  {Leaver}},\ }\bibfield  {title} {\bibinfo {title} {{An Analytic
+  representation for the quasi normal modes of Kerr black holes}},\ }\href
+  {https://doi.org/10.1098/rspa.1985.0119} {\bibfield  {journal} {\bibinfo
+  {journal} {Proc. R. Soc. A}\ }\textbf {\bibinfo {volume} {402}},\ \bibinfo
+  {pages} {285} (\bibinfo {year} {1985})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hartman}\ \emph {et~al.}(2010)\citenamefont
+  {Hartman}, \citenamefont {Song},\ and\ \citenamefont {Strominger}}]{HSS2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Hartman}}, \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Song}},\ and\
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Strominger}},\ }\bibfield
+   {title} {\bibinfo {title} {{Holographic Derivation of Kerr-Newman Scattering
+  Amplitudes for General Charge and Spin}},\ }\href
+  {https://doi.org/10.1007/JHEP03(2010)118} {\bibfield  {journal} {\bibinfo
+  {journal} {JHEP}\ }\textbf {\bibinfo {volume} {2010}}\bibfield  {number}
+  {\bibinfo  {number} { (03)},\ \bibinfo {pages} {118}},\ }\Eprint
+  {https://arxiv.org/abs/0908.3909} {arXiv:0908.3909 [hep-th]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Oshita}(2024)}]{Oshita2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Oshita}},\ }\bibfield  {title} {\bibinfo {title} {{Greybody factors
+  imprinted on black hole ringdowns: An alternative to superposed quasinormal
+  modes}},\ }\href {https://doi.org/10.1103/PhysRevD.109.104028} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {109}},\ \bibinfo {pages} {104028} (\bibinfo {year} {2024})},\ \Eprint
+  {https://arxiv.org/abs/2309.05725} {arXiv:2309.05725 [gr-qc]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {de~Moura}\ and\ \citenamefont
+  {Ullrich}(2021)}]{Lean4Software}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {de~Moura}}\ and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Ullrich}},\ }\bibfield  {title} {\bibinfo {title} {The {Lean 4} theorem
+  prover and programming language},\ }in\ \href
+  {https://doi.org/10.1007/978-3-030-79876-5_37} {\emph {\bibinfo {booktitle}
+  {Automated Deduction -- CADE 28}}}\ (\bibinfo  {publisher} {Springer},\
+  \bibinfo {year} {2021})\ pp.\ \bibinfo {pages} {625--635}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{The mathlib Community}}(2020)}]{MathlibSoftware}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{The mathlib
+  Community}}},\ }\bibfield  {title} {\bibinfo {title} {The {Lean} mathematical
+  library},\ }in\ \href {https://doi.org/10.1145/3372885.3373824} {\emph
+  {\bibinfo {booktitle} {Proceedings of the 9th ACM SIGPLAN International
+  Conference on Certified Programs and Proofs}}}\ (\bibinfo  {publisher}
+  {ACM},\ \bibinfo {year} {2020})\ pp.\ \bibinfo {pages} {367--381}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Meurer}\ \emph {et~al.}(2017)\citenamefont {Meurer},
+  \citenamefont {Smith}, \citenamefont {Paprocki} \emph
+  {et~al.}}]{SymPySoftware}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Meurer}}, \bibinfo {author} {\bibfnamefont {C.~P.}\ \bibnamefont {Smith}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Paprocki}}, \emph
+  {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{SymPy}: symbolic computing
+  in {Python}},\ }\href {https://doi.org/10.7717/peerj-cs.103} {\bibfield
+  {journal} {\bibinfo  {journal} {PeerJ Comput. Sci.}\ }\textbf {\bibinfo
+  {volume} {3}},\ \bibinfo {pages} {e103} (\bibinfo {year} {2017})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Johansson}(2017)}]{ArbSoftware}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Johansson}},\ }\bibfield  {title} {\bibinfo {title} {{Arb}: Efficient
+  arbitrary-precision midpoint-radius interval arithmetic},\ }\href
+  {https://doi.org/10.1109/TC.2017.2690633} {\bibfield  {journal} {\bibinfo
+  {journal} {IEEE Trans. Comput.}\ }\textbf {\bibinfo {volume} {66}},\ \bibinfo
+  {pages} {1281} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Harris}\ \emph {et~al.}(2020)\citenamefont {Harris},
+  \citenamefont {Millman}, \citenamefont {van~der Walt} \emph
+  {et~al.}}]{NumPySoftware}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~R.}\ \bibnamefont
+  {Harris}}, \bibinfo {author} {\bibfnamefont {K.~J.}\ \bibnamefont {Millman}},
+  \bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont {van~der Walt}}, \emph
+  {et~al.},\ }\bibfield  {title} {\bibinfo {title} {Array programming with
+  {NumPy}},\ }\href {https://doi.org/10.1038/s41586-020-2649-2} {\bibfield
+  {journal} {\bibinfo  {journal} {Nature}\ }\textbf {\bibinfo {volume} {585}},\
+  \bibinfo {pages} {357} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Virtanen}\ \emph {et~al.}(2020)\citenamefont
+  {Virtanen}, \citenamefont {Gommers}, \citenamefont {Oliphant} \emph
+  {et~al.}}]{SciPySoftware}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Virtanen}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Gommers}},
+  \bibinfo {author} {\bibfnamefont {T.~E.}\ \bibnamefont {Oliphant}}, \emph
+  {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{SciPy} 1.0: fundamental
+  algorithms for scientific computing in {Python}},\ }\href
+  {https://doi.org/10.1038/s41592-019-0686-2} {\bibfield  {journal} {\bibinfo
+  {journal} {Nat. Methods}\ }\textbf {\bibinfo {volume} {17}},\ \bibinfo
+  {pages} {261} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nasipak}(2026)}]{NasipakPybhpt2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Nasipak}},\ }\href {https://doi.org/10.5281/zenodo.18317623} {\bibinfo
+  {title} {{pybhpt}, version 1.0.0}} (\bibinfo {year} {2026})\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{The mpmath development
+  team}}(2026)}]{MpmathSoftware}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{The mpmath development
+  team}}},\ }\href {https://pypi.org/project/mpmath/} {\bibinfo {title}
+  {{mpmath}: a {Python} library for arbitrary-precision floating-point
+  arithmetic (versions 1.3.0 and 1.4.1)}} (\bibinfo {year} {2026})\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Hunter}(2007)}]{Hunter2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~D.}\ \bibnamefont
+  {Hunter}},\ }\bibfield  {title} {\bibinfo {title} {{Matplotlib}: A 2d
+  graphics environment},\ }\href {https://doi.org/10.1109/MCSE.2007.55}
+  {\bibfield  {journal} {\bibinfo  {journal} {Comput. Sci. Eng.}\ }\textbf
+  {\bibinfo {volume} {9}},\ \bibinfo {pages} {90} (\bibinfo {year}
+  {2007})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Abedi}(2026{\natexlab{c}})}]{AbediRepo2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Abedi}},\ }\href@noop {} {\bibinfo {title} {{Code and data for ``A
+  nonthermal frequency scale for gravitational-wave reflection by Kerr black
+  holes''}}} (\bibinfo {year} {2026}{\natexlab{c}}),\ \bibinfo {note} {{GitHub}
+  repository,
+  \url{https://github.com/jahedabedi/kerr-greybody-reflection}}\BibitemShut
+  {NoStop}%
+\end{thebibliography}%

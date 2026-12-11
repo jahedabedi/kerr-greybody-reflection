@@ -1,0 +1,14 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'KerrMatching.amplitude_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.wedge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.wedge_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.ratio_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.energy_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.inward_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.matching_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.three_wave_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.inward_ray_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.outer_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrMatching.inner_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+11 theorems checked; only standard foundations.
